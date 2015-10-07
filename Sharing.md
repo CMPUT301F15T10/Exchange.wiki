@@ -30,4 +30,4 @@ Exception:
 * Item is not Sharable
 * System prompts user to choose sharable Item
 
-Include: [[Friend]], [[Owner]],[[ownerInventory]], [[inventoryItem]], [[Inventory]]
+Include: [[Friend]], [[Owner]], [[ownerInventory]], [[inventoryItem]], [[Inventory]]
