@@ -1,26 +1,54 @@
+NOT COMPLETED
+
 ==US04.01.01==
 {|
 |-
 |User Stories
 || As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
 |-
+| Trade With Friend
+|-
 |Participating Actors
-|| User
+|| User as a borrower
 |-
 |Goal
 ||Offer a trade with a friend. One item from owner's inventory and 0 or more items from the borrower's inventory.
 |-
 |Trigger
-||User click on trade button
+||User wants to trade with a friend
 |-
 |Precondition
-||At least one friend exists in friends list.
+||The person they want to trade has to be their friend.
 |-
 |Postcondition
 ||Trade is made, waiting friend to response
 |-
 |Basic Flow
-||1. User searches a friend <br />
+||1. User go to the home page <br />
+2. The browse people <br />
+//3. person search the peroson in the search bar <br />
+3. Inside the search person activity, user is able to view friends, select if they want to select people or friend <br />
+4. Type the name in search bar <br />
+5. If that person is a friend, then the name is on the scrollable list < br />
+6. Click on friends entry <br />
+7. popup window appears -> select trade with him
+Once selected thing, direct to the trade activity -> trade friends ...
+click view trade items
+Goes to the Items to Trade where you can select add more 
+if add more in friend's items
+direct to the inventory page where items from their friends wiill appear
+browse the item list
+click on any of the item -> for now only one 
+click on the setting button
+popup menu appears -> adds this item to the trade item list
+Back to activity
+select my items (add more)
+repeat what user did as in their friends
+back to the item to trade activity
+then confim -> popups a windows 
+trade status change to request sent
+
+1. User searches a friend <br />
 2. System shows the friend list to the user <br />
 3. User searches his/her friend's inventory <br />
 4. System shows their friend's inventory list of shareable items to the user <br />
@@ -33,7 +61,9 @@
 11. User offers a trade
 |-
 |Exceptions
-||1. No friends in borrower's friends list <br />
+||The person you want to trade is not a friend
+* Follow UC 02.02.01 to add that person as a friend
+//1. No friends in borrower's friends list <br />
 3. Nothing in the friend's inventory
 |}
 
@@ -45,10 +75,11 @@
 || As an owner, when a borrower offers a trade I will be notified of the trade.
 |- 
 |Participating Actors
-|| Sysadmin
+|| Trade Manager
 |-
 |Goal
-|| As a sysadmin, I want to send notification to user when there is an incoming trade
+|| Displays the number of requests that comes
+As a Trade Manager, I want to send notification to user when there is an incoming trade
 |-
 |Trigger
 || When one incoming trade that involves user as an owner
@@ -57,10 +88,11 @@
 || One friend made a trade involving user as an owner
 |-
 |Postcondition
-|| 
+|| The request is added to the trade request list
 |-
 |Basic Flow
 || 1. System receives a trade that involves user as an owner and sends a notification to the user
+
 |-
 |Exceptions
 ||
@@ -88,7 +120,14 @@
 || Accept or decline the offer
 |-
 |Basic Flow
-||1. System receives and offer that involves the user <br />
+||1. User can see the trade request 
+click on the trade in the trade list
+back to trade activity accept/abort -> accept/reject
+click reject 
+popup window -> confirm or make a counter trade
+if user selects counter trade then go to US04.
+
+1. System receives and offer that involves the user <br />
 2. User sees the offer <br />
 3. System gives user an option to accept or decline the offer <br />
 4. User has an option to accept or decline the offer
@@ -107,7 +146,7 @@
 || User
 |-
 |Goal
-|| Offer a counter trade
+|| Offer a counter trade if they reject a trade
 |-
 |Trigger
 || After an user declined an offer, they have an option to offer a counter trade
@@ -119,12 +158,16 @@
 || Counter trade is made
 |-
 |Basic Flow
-||1. User declines the trade <br />
+||Continue from US04.03, if user clicks the counter trade button when they reject a trade
+system shows the trade activity
+user follows the guideline of making a trade 
+
+1. User declines the trade <br />
 2. System gives user an option to see if they want to offer an counter trade <br />
 3. If user choose yes, then user make a trade 
 |-
 |Exceptions
-|| 3. No more shareable item in user's inventory
+|| Similar exception as in making a trade
 |}
 
 ==US04.05.01==
@@ -140,16 +183,23 @@
 || Edit the trade
 |-
 |Trigger
-|| When one trade involves me as an owner or a borrower
+|| If the user wants to edit the trade
 |-
 |Precondition
 || Trade involves me as an owner or a borrower
 |-
 |Postcondition
-|| Edit the trade details
+|| Edit the trade details, and then the trade details get updated
 |-
 |Basic Flow
-|| 1. User edit the trade detail (add/remove items) <br />
+||Trade activity is displayed
+User can click on the friends' name button 
+popup menu -> trade with another friend
+User clicks on the view items button
+System shows the items to trade activity
+Similar to making a trade
+
+ 1. User edit the trade detail (add/remove items) <br />
 2. System updates the trade detail
 |-
 |Exceptions
@@ -169,7 +219,7 @@
 || Cancel the trade
 |-
 |Trigger
-|| User hit the Delete This Trade button
+|| User does not want to make a trade anymore
 |-
 |Precondition
 || Trade involves user as an owner or a borrower
@@ -178,7 +228,8 @@
 || Trade cancelled
 |-
 |Basic Flow
-|| 1. User cancel the trade when composing that trade <br />
+|| In trade activity, user can click Delete button to delete the trade
+1. User cancel the trade when composing that trade <br />
 2. System deletes the trade and tells the other user that the trade terminated
 |-
 |Exceptions
@@ -192,7 +243,7 @@
 || As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 |-
 |Participating Actors
-|| User
+|| System
 |-
 |Goal
 || Both owner and borrower get an email about the trade details. Owner can comment on how to proceed the trade
@@ -201,20 +252,26 @@
 || Trade is accepted by the owner
 |-
 |Precondition
-|| Trade is accepted by the owner
+|| Trade is accepted by the owner. Every user has an email address
 |-
 |Postcondition
 || Both owner and borrower get an email about the trade details
 |-
 |Basic Flow
-||1. User as an owner accepts the trade <br />
+||User click the confirm button on the trade activity
+System popups box -> email will be sent to both parties, do you want to add any comments -> yes/no
+User hits yes
+System opens the email app
+user can type their comments
+
+1. User as an owner accepts the trade <br />
 2. System record the trade details, including the relevant information about the items <br />
 3. User as an owner comments on how to proceed the trade <br />
 4. System sends and email about the trade details and the owner's comments
 
 |-
 |Exceptions
-||
+|| User has not set up their email account yet
 |}
 
 ==US04.08.01==
@@ -230,16 +287,23 @@
 || View the trades history that involves me
 |-
 |Trigger
-|| User pressed the View History button
+|| User wants to view their past trade history. User pressed the My past trade button or My Current Trades button
 |-
 |Precondition
-|| Trade was made before
+|| At least one trade involves the user either as an owner or a borrower
 |-
 |Postcondition
 ||
 |-
 |Basic Flow
-|| 1. System displays the trade history
+||User enters the trade manager activity from the home activity
+User can press the current Trade button if they want to view the current trade activity
+The current trade shows up
+User can press the past trade if they want to     past
+    past shows up
+
+
+ 1. System displays the trade history
 |-
 |Exceptions
 || 1. No trade was made before
@@ -258,7 +322,7 @@
 || View the trade history that separated into my trade offers and trades that offered to me 
 |-
 |Trigger
-|| User pressed the View History button
+|| User wants to view their past trade history. User pressed the My past trade button or My Current Trades button. User has an option
 |-
 |Precondition
 || Trade was made before
@@ -267,8 +331,13 @@
 ||
 |-
 |Basic Flow
-|| 1. System displays the trade history that separated into two parts - My trade offers and Trades that offered to me
+|| Follow steps 04.08
+In addition to that, user can select the view option where to view the their offer or the trade offers to them.
+
+1. System displays the trade history that separated into two parts - My trade offers and Trades that offered to me
 |-
 |Exceptions
-|| 1. No trade was made before
+|| 1. No trade was made before <br />
+No trades that involves me as an owner <br />
+No trades that involves me as a borrower
 |}
