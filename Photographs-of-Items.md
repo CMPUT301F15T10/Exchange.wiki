@@ -20,7 +20,7 @@ _Basic Flow of Events:_
 
         1.3. owner selects 'edit item'
 
-        1.4. owner selects either 'add' or 'delete'
+        1.4. owner selects 'add' 
 
 	2. System prompts owner to select a photo to upload
 
@@ -90,7 +90,7 @@ Basic Flow of Events:
 
          1.1 A pop up menu appears
 
-         1.2 Select edit item where they can add/delete photo`
+         1.2 Select edit item, "delete" photo`
 
 	`2. System asks user to confirm`
 
