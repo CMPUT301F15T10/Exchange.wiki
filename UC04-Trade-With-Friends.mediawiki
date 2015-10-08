@@ -6,8 +6,6 @@ NOT COMPLETED
 |User Stories
 || As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
 |-
-| Trade With Friend
-|-
 |Participating Actors
 || User as a borrower
 |-
@@ -24,17 +22,21 @@ NOT COMPLETED
 ||Trade is made, waiting friend to response
 |-
 |Basic Flow
-||1. User go to the home page <br />
-2. The browse people <br />
-//3. person search the peroson in the search bar <br />
-3. Inside the search person activity, user is able to view friends, select if they want to select people or friend <br />
-4. Type the name in search bar <br />
-5. If that person is a friend, then the name is on the scrollable list < br />
-6. Click on friends entry <br />
-7. popup window appears -> select trade with him
-Once selected thing, direct to the trade activity -> trade friends ...
-click view trade items
-Goes to the Items to Trade where you can select add more 
+||1. User goes to the home page <br />
+2. User clicks on the Browse/Search People button <br />
+3. System directs user to search people activity <br />
+4. Inside the search person activity, user is able to view friends, select if they want to select people or friend <br />
+5. System displays a list of friends <br />
+6. User types the name in search bar <br />
+7. System looks for a specific person corresponding to that name <br />
+8. If that person is a friend, then the name is on the scrollable list < br />
+9. System displays that person on the scrollable list <br />
+10. User clinks on friends entry <br />
+11. System shows a popup window, with option of selecting trade with him/her <br />
+12. User decides to trade with him/her <br />
+13. System directs user to the trade activity where they can trade with friends <br />
+14. User clicks on view trade items <br />
+15. Goes to the Items to Trade where you can select add more 
 if add more in friend's items
 direct to the inventory page where items from their friends wiill appear
 browse the item list
