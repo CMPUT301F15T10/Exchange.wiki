@@ -10,6 +10,7 @@ Friends Team:
 * Put Your name Here
 * If You
 * Are in the Friends Team
+* Yishuo
 
 Inventory Team:
 * Chuck
