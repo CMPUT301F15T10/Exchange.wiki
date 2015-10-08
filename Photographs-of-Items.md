@@ -6,7 +6,7 @@ _Participating Actor:_ `Owner`
 
 _Goal:_ `As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.`
 
-_Trigger:_ `Click on "add photo" next to item`
+_Trigger:_ `Click on item, pop down menu will appear, select "edit item" where they can choose to add/delete photos
 
 _Preconditions:_` On page of item, item exists `
 
@@ -15,6 +15,12 @@ _Post-condition:_` Photo is now linked to item
 _Basic Flow of Events:_
 
 	1. Owner clicks to add photo
+
+        1.2. Pop down menu appears
+
+        1.3. owner selects 'edit item'
+
+        1.4. owner selects either 'add' or 'delete'
 
 	2. System prompts owner to select a photo to upload
 
@@ -26,9 +32,7 @@ _Basic Flow of Events:_
 
 _Exceptions:_
 
-        1. User decides not to upload photo
-
-	    2. User selects something that is not a photo or correct format
+ 	    2. User selects something that is not a photo or correct format
   
 
 _Constraints:_ 
@@ -45,7 +49,7 @@ _Participating Actor:_ `Owner`
 
 _Goal:_ `As an owner, I want to view any attached photograph for an item.`
 
-_Trigger:_ `Click on photo to enlarge it, click on item`
+_Trigger:_ `Click on photo to enlarge it`
 
 _Preconditions:_ `Photo exists, item exists`
 
@@ -53,7 +57,7 @@ _Post-condition: _`return to previous page`
 
 _Basic Flow of Events: _
 
-	`1. Owner clicks on photo`
+	`1. Owner clicks on thumbnail`
 
 	`2. System enlarges photo `
 
@@ -74,7 +78,7 @@ _Participating Actor:_ `Owner`
 
 _Goal_: ` As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.`
 
-_Trigger_: `User clicks "delete" next to image`
+_Trigger_: `Owner clicks on to item, a pop up menu appears, selects edit item where they can add/delete photo`
 
 _Preconditions_: `Image exists, on page of image`
 
@@ -82,7 +86,11 @@ _Post-condition:_ `Photo is removed, no longer attached to item `
 
 Basic Flow of Events:
 
-	`1. Owner clicks "delete" next to image`
+	`1. Owner clicks on to item
+
+         1.1 A pop up menu appears
+
+         1.2 Select edit item where they can add/delete photo`
 
 	`2. System asks user to confirm`
 
@@ -138,15 +146,21 @@ _Participating Actor:_ `Borrower`
 
 _Goal_: `As a borrower, I want to enable or disable photograph downloads.`
 
-_Trigger_: `Check box verifying wish to download photographs`
+_Trigger_: `On home page, select options, select configuration page, check box verifying wish to download photographs`
 
-_Preconditions_: ` Must be on profile`
+_Preconditions_: 'Must start on home page'
 
 _Post-condition:_ ` App will either download or not download photographs `
 
 _Basic Flow of Events:_
 
-	1. User clicks option for "Enable/Disable photograph download"
+	1. On home page 
+
+        1.1 select options
+
+        1.2 select configuration
+
+        1.3 Select box terrifying wish to download image 
 
 	2. System prompts for confirmation of downloading photographs
 
@@ -156,7 +170,7 @@ _Basic Flow of Events:_
 
 _Exceptions:_
 
-	3. User denies the download of photographs
+	N/A
 
 
 _Constraints:_
