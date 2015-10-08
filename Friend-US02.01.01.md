@@ -12,7 +12,7 @@ Postcondition: successfully attach a username to an account
 
 Basic Flow:
 
-User creates an account
-System Returns a Prompt, asking for username
-User Enters username
-username is attached to the **PERSON**
+* User creates an account
+* System Returns a Prompt, asking for username
+* User Enters username
+* username is attached to the **PERSON**
