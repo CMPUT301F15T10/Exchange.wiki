@@ -1,0 +1,274 @@
+==US04.01.01==
+{|
+|-
+|User Stories
+|| As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+||Offer a trade with a friend. One item from owner's inventory and 0 or more items from the borrower's inventory.
+|-
+|Trigger
+||User click on trade button
+|-
+|Precondition
+||At least one friend exists in friends list.
+|-
+|Postcondition
+||Trade is made, waiting friend to response
+|-
+|Basic Flow
+||1. User searches a friend <br />
+2. System shows the friend list to the user <br />
+3. User searches his/her friend's inventory <br />
+4. System shows their friend's inventory list of shareable items to the user <br />
+5. User finds one item in his/her friend's inventory <br />
+6. System adds that item into the trade list <br />
+7. User searches borrower's inventory <br />
+8. System shows user's inventory list to the user <br />
+9. User adds 0 or many items from borrower's inventory <br />
+10. System adds items that user selected to the trade list <br />
+11. User offers a trade
+|-
+|Exceptions
+||1. No friends in borrower's friends list <br />
+3. Nothing in the friend's inventory
+|}
+
+
+==US04.02.01==
+{|
+|-
+|User Stories
+|| As an owner, when a borrower offers a trade I will be notified of the trade.
+|- 
+|Participating Actors
+|| Sysadmin
+|-
+|Goal
+|| As a sysadmin, I want to send notification to user when there is an incoming trade
+|-
+|Trigger
+|| When one incoming trade that involves user as an owner
+|-
+|Precondition
+|| One friend made a trade involving user as an owner
+|-
+|Postcondition
+|| 
+|-
+|Basic Flow
+|| 1. System receives a trade that involves user as an owner and sends a notification to the user
+|-
+|Exceptions
+||
+|}
+
+==US04.03.01==
+{|
+|-
+|User Stories
+|| As an owner, I can accept or decline a trade.
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+|| As and owner, I can accept or decline a trade
+|-
+|Trigger
+|| When one trade involves me as an owner
+|-
+|Precondition
+|| One friend made a trade involving me as an owner
+|-
+|Postcondition
+|| Accept or decline the offer
+|-
+|Basic Flow
+||1. System receives and offer that involves the user <br />
+2. User sees the offer <br />
+3. System gives user an option to accept or decline the offer <br />
+4. User has an option to accept or decline the offer
+|-
+|Exceptions
+||
+|}
+
+==US04.04.01==
+{|
+|-
+|User Stories
+|| As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+|| Offer a counter trade
+|-
+|Trigger
+|| After an user declined an offer, they have an option to offer a counter trade
+|-
+|Precondition
+|| User declined an offer
+|-
+|Postcondition
+|| Counter trade is made
+|-
+|Basic Flow
+||1. User declines the trade <br />
+2. System gives user an option to see if they want to offer an counter trade <br />
+3. If user choose yes, then user make a trade 
+|-
+|Exceptions
+|| 3. No more shareable item in user's inventory
+|}
+
+==US04.05.01==
+{|
+|-
+|User Stories
+|| As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+|| Edit the trade
+|-
+|Trigger
+|| When one trade involves me as an owner or a borrower
+|-
+|Precondition
+|| Trade involves me as an owner or a borrower
+|-
+|Postcondition
+|| Edit the trade details
+|-
+|Basic Flow
+|| 1. User edit the trade detail (add/remove items) <br />
+2. System updates the trade detail
+|-
+|Exceptions
+||
+|}
+
+==US04.06.01==
+{|
+|-
+|User Stories
+|| As a borrower, when composing a trade or counter-trade I can delete the trade
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+|| Cancel the trade
+|-
+|Trigger
+|| User hit the Delete This Trade button
+|-
+|Precondition
+|| Trade involves user as an owner or a borrower
+|-
+|Postcondition
+|| Trade cancelled
+|-
+|Basic Flow
+|| 1. User cancel the trade when composing that trade <br />
+2. System deletes the trade and tells the other user that the trade terminated
+|-
+|Exceptions
+||
+|}
+
+==US04.07.01==
+{|
+|-
+|User Stories
+|| As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+|| Both owner and borrower get an email about the trade details. Owner can comment on how to proceed the trade
+|-
+|Trigger
+|| Trade is accepted by the owner
+|-
+|Precondition
+|| Trade is accepted by the owner
+|-
+|Postcondition
+|| Both owner and borrower get an email about the trade details
+|-
+|Basic Flow
+||1. User as an owner accepts the trade <br />
+2. System record the trade details, including the relevant information about the items <br />
+3. User as an owner comments on how to proceed the trade <br />
+4. System sends and email about the trade details and the owner's comments
+
+|-
+|Exceptions
+||
+|}
+
+==US04.08.01==
+{|
+|-
+|User Stories
+|| As an owner or borrower, I can browse all past and current trades involving me.
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+|| View the trades history that involves me
+|-
+|Trigger
+|| User pressed the View History button
+|-
+|Precondition
+|| Trade was made before
+|-
+|Postcondition
+||
+|-
+|Basic Flow
+|| 1. System displays the trade history
+|-
+|Exceptions
+|| 1. No trade was made before
+|}
+
+==US04.09.01==
+{|
+|-
+|User Stories
+|| As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+|-
+|Participating Actors
+|| User
+|-
+|Goal
+|| View the trade history that separated into my trade offers and trades that offered to me 
+|-
+|Trigger
+|| User pressed the View History button
+|-
+|Precondition
+|| Trade was made before
+|-
+|Postcondition
+||
+|-
+|Basic Flow
+|| 1. System displays the trade history that separated into two parts - My trade offers and Trades that offered to me
+|-
+|Exceptions
+|| 1. No trade was made before
+|}
