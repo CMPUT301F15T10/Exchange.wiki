@@ -1,4 +1,4 @@
-NOT COMPLETED
+US04.05.01 done
 
 ==US04.01.01==
 {|
@@ -31,44 +31,33 @@ NOT COMPLETED
 7. System looks for a specific person corresponding to that name <br />
 8. If that person is a friend, then the name is on the scrollable list < br />
 9. System displays that person on the scrollable list <br />
-10. User clinks on friends entry <br />
+10. User clicks on friends entry <br />
 11. System shows a popup window, with option of selecting trade with him/her <br />
 12. User decides to trade with him/her <br />
 13. System directs user to the trade activity where they can trade with friends <br />
-14. User clicks on view trade items <br />
-15. Goes to the Items to Trade where you can select add more 
-if add more in friend's items
-direct to the inventory page where items from their friends wiill appear
-browse the item list
-click on any of the item -> for now only one 
-click on the setting button
-popup menu appears -> adds this item to the trade item list
-Back to activity
-select my items (add more)
-repeat what user did as in their friends
-back to the item to trade activity
-then confim -> popups a windows 
-trade status change to request sent
-
-1. User searches a friend <br />
-2. System shows the friend list to the user <br />
-3. User searches his/her friend's inventory <br />
-4. System shows their friend's inventory list of shareable items to the user <br />
-5. User finds one item in his/her friend's inventory <br />
-6. System adds that item into the trade list <br />
-7. User searches borrower's inventory <br />
-8. System shows user's inventory list to the user <br />
-9. User adds 0 or many items from borrower's inventory <br />
-10. System adds items that user selected to the trade list <br />
-11. User offers a trade
+14. User clicks on View Trade Items to see a list of items <br />
+15. System directs user to Items to Trade activity and displays a list of items <br />
+16. User clicks on Add More items besides Friend's Items to add items from their friend's inventory <br />
+17. System directs user to the inventory page where items from their friends' inventory will appear <br />
+18. User can browse the item list and they are able to click one of the items to the Friend's Items list <br />
+19. System pops up a window where user can confirm that they want to add the item to the trade item list <br />
+20. User adds the item to the trade item list <br />
+21. System adds the item to the trade item list, goes back to the Items to Trade activity <br />
+22. User select Add More button besides My Items (if they want to add some items) <br />
+23. System directs user to the inventory page where items from user's inventory will appear <br />
+24. User can browse the item list and they are able to click some items and add to the My Items list <br />
+25. System pops up a window where user can confirm that they want to add the item to the trade item list <br />
+26. User adds the item to the trade item list (if any) <br />
+27. System adds the item to the trade item list (if any), goes back to the Items to Trade activity <br />
+28. User click the Confirm button <br />
+29. System changes the trade status to "Request Sent"
 |-
 |Exceptions
-||The person you want to trade is not a friend
+||4. The person you want to trade is not a friend
 * Follow UC 02.02.01 to add that person as a friend
-//1. No friends in borrower's friends list <br />
-3. Nothing in the friend's inventory
+16. Nothing in the friend's inventory
 |}
-
+* Note: In Basic Flow 18, user can only select one item from their friends' inventory for now
 
 ==US04.02.01==
 {|
@@ -80,8 +69,7 @@ trade status change to request sent
 || Trade Manager
 |-
 |Goal
-|| Displays the number of requests that comes
-As a Trade Manager, I want to send notification to user when there is an incoming trade
+|| As a Trade Manager, I want to send notification to user when there is an incoming trade
 |-
 |Trigger
 || When one incoming trade that involves user as an owner
@@ -94,7 +82,6 @@ As a Trade Manager, I want to send notification to user when there is an incomin
 |-
 |Basic Flow
 || 1. System receives a trade that involves user as an owner and sends a notification to the user
-
 |-
 |Exceptions
 ||
@@ -122,17 +109,13 @@ As a Trade Manager, I want to send notification to user when there is an incomin
 || Accept or decline the offer
 |-
 |Basic Flow
-||1. User can see the trade request 
-click on the trade in the trade list
-back to trade activity accept/abort -> accept/reject
-click reject 
-popup window -> confirm or make a counter trade
-if user selects counter trade then go to US04.
-
-1. System receives and offer that involves the user <br />
-2. User sees the offer <br />
-3. System gives user an option to accept or decline the offer <br />
-4. User has an option to accept or decline the offer
+||1. System displays the number of trade request <br />
+2. User clicks Check Them button to see a list of trade request <br />
+3. System directs user to the Trade Request Activity and displays a list of trade requests <br />
+4. User clicks on one trade request in the trade list <br />
+5. System goes to the Current Trade activity <br />
+6. User can accept/reject the offer. If user accepts the offer, proceed to US04.05.01. If user rejects the offer, then... <br />
+7. System pops up a window, allowing user to confirm that they want to reject the offer 
 |-
 |Exceptions
 ||
@@ -160,13 +143,9 @@ if user selects counter trade then go to US04.
 || Counter trade is made
 |-
 |Basic Flow
-||Continue from US04.03, if user clicks the counter trade button when they reject a trade
-system shows the trade activity
-user follows the guideline of making a trade 
-
-1. User declines the trade <br />
-2. System gives user an option to see if they want to offer an counter trade <br />
-3. If user choose yes, then user make a trade 
+||1. Continued from US04.03.01, user clicks the counter trade button when they reject a trade <br />
+2. System goes to the Current Trade activity <br />
+3. User follows the same procedure as making an offer
 |-
 |Exceptions
 || Similar exception as in making a trade
@@ -194,15 +173,13 @@ user follows the guideline of making a trade
 || Edit the trade details, and then the trade details get updated
 |-
 |Basic Flow
-||Trade activity is displayed
-User can click on the friends' name button 
-popup menu -> trade with another friend
-User clicks on the view items button
-System shows the items to trade activity
-Similar to making a trade
-
- 1. User edit the trade detail (add/remove items) <br />
-2. System updates the trade detail
+||1. System displays Current Trade activity <br />
+2. User can click on the friend's name field <br />
+3. System pops up a window asking if the user wants to trade with another friend <br />
+4. User clicks on the View Items button <br />
+5. Systems goes to the Items to Trade activity <br />
+6. Similar procedure as making a trade <br />
+7. System updates the trade details
 |-
 |Exceptions
 ||
