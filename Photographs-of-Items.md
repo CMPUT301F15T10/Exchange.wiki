@@ -8,11 +8,11 @@ _Goal:_ `As an owner, I want to optionally attach photographs of items to the it
 
 _Trigger:_ `Click on "add photo" next to item`
 
-_Preconditions:_ `On page of item, item exists `
+_Preconditions:_` On page of item, item exists `
 
-_Post-condition: _`Photo is now linked to item
+_Post-condition:_` Photo is now linked to item
 
-_Basic Flow of Events: _
+_Basic Flow of Events:_
 
 	1. Owner clicks to add photo
 
