@@ -160,7 +160,7 @@ _Basic Flow of Events:_
 
         1.2 select configuration
 
-        1.3 Select box terrifying wish to download image 
+        1.3 Select box verrifying wish to download image 
 
 	2. System prompts for confirmation of downloading photographs
 
