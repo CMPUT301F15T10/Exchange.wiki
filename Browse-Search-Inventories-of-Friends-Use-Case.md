@@ -14,11 +14,13 @@
 
 1. borrower click on the browse/search People button from the main page
 
-2. borrower long click the name of a friend after you get the the list of friends
+2. find a specific person by search
 
-3. system prompt option button
+3. borrower long click the name of a friend after you get the the list of friends
 
-4. borrower choose the view inventory option
+4. system prompt option button
+
+5. borrower choose the view inventory option
 
 
 
@@ -49,15 +51,17 @@
 
 1. borrower click on the browse/search People button from the main page
 
-2. borrower long click the name of a friend after you get the the list of friends
+2. find a specific person by search
 
-3. system prompt option button
+3. borrower long click the name of a friend after you get the the list of friends
 
-4. borrower choose the view inventory option
+4. system prompt option button
 
-5. borrower click the the "sort by" option button
+5. borrower choose the view inventory option
 
-6. borrower choose the category option
+6. borrower click the the "sort by" option button
+
+7. borrower choose the category option
 
 
 
@@ -90,21 +94,23 @@
 
 1. borrower click on the browse/search People button from the main page
 
-2. borrower long click the name of a friend after you get the the list of friends
+2. find a specific person by search
 
-3. system prompt option button
+3. borrower long click the name of a friend after you get the the list of friends
+
+4. system prompt option button
 
 4. borrower choose the view inventory option
 
-5. borrower click the the "sort by" option button
+6. borrower click the the "search by" option button
 
-6. borrower choose the text option
+7. borrower choose the text option
 
-7. system prompt a text-in bar
+8. system prompt a text-in bar
 
-8. borrower insert the text he want to search by
+9. borrower insert the text he want to search by
 
-9. system shown a list matched the text
+10. system shown a list matched the text
 
 
 
