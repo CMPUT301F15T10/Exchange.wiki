@@ -27,12 +27,17 @@ Postcondition: Inventory Item is Removed and attributed to Owner's Inventory
 
 Basic Flow:
 
-1 User prompts System to Remove an Item
-2 System Returns a Prompt, Asking if the User is Sure
-3 User Selects Yes
-   3.1 Data is deleted from the User's Inventory
-3 User Selects No
-   3.2 Data Prompt is removed and Data is NOT removed.
+1) User prompts System to Remove an Item
+
+2) System Returns a Prompt, Asking if the User is Sure
+
+3) User Selects Yes
+
+   3.1) Data is deleted from the User's Inventory
+
+3) User Selects No
+
+   3.2) Data Prompt is removed and Data is NOT removed.
 ----------------------------------------------------
 USE CASE **Owner Updates Item**
 
