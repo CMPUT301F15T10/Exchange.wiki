@@ -35,4 +35,4 @@
 
 6.1 no matched category
 
-6.2 mo inventory for one category
+6.2 no inventory for one category
