@@ -1,18 +1,19 @@
-USE CASE addFriend
+**USE CASE addFriend**
 
-Main actors: Owner
+**Main actors**: Owner
 
-Goal: Add **PERSON** as friends and form a list
+**Goal**: Add **PERSON** as friends and form a list
 
-Trigger: click on "add a friend" button
+**Trigger**: click on "add a friend" button
 
-Precondition: Owner know the information
+**Precondition**: Owner know the information
 
-Postcondition: Target person is successfully added and displayed in friend list
+**Postcondition**: Target person is successfully added and displayed in friend list
 
-Basic Flow:
+**Basic Flow**:
 
-* User click "add a friend" button
-* System Returns a Prompt, asking for Name, or ID.
-* User Enters Information
-* Friend is added in the User's friendlist
+1. User click "add a friend" button
+2. System Returns a Prompt, asking for Name, or ID.
+3. User Enters Information, and click confirm
+4. Friend is added in the User's friendlist
+5. System refresh friendlist displayed on friend page
