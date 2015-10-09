@@ -20,7 +20,7 @@ Inventory Team:
 
 **Milestone Goals:**
 
-1. Project Part 2: Started development of the Friend and Inventory classes. Dissection of the Use Cases from the User Stories, and filling out the Wiki further. Create some of the [test cases](https://github.com/CMPUT301F15T10/Exchange/tree/master/app/src/androidTest/java/cmput301f15t10/exchange). 
+1. Project Part 2: Started development of the Friend and Inventory classes. Dissection of the Use Cases from the User Stories, and filling out the Wiki further. Create some of the test cases. 
 
 1. Project Part 3: 90% Completion of the Friends and Inventory Subprojects. All test cases for all classes, interfaces, and subclasses inside the Friends and Inventory classes WILL be completed by this point. All User stories for Inventory, Friends, and Browse Search will be completed. Begin work on Trading and Sharing. Photo uploads. Base groundwork laid for Serialization and Online Integration. The whole UI should be done.
 
