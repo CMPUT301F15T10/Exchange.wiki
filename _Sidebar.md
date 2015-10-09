@@ -3,7 +3,7 @@
 * [Release Planning](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F15T10/Exchange/wiki/Glossary)  
 * [Competitive Products](https://github.com/CMPUT301F15T10/Exchange/wiki/Competitive-Products)  
-* [Task Management](https://github.com/CMPUT301F15T10/Exchange/wiki/Project-Part-2-task-management)
+* [Task Management](https://github.com/CMPUT301F15T10/Exchange/wiki/Task-Management)
 * [LICENSE](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
 
 ## Major UI and Storyboards
