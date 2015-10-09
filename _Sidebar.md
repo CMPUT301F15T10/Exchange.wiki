@@ -42,3 +42,4 @@
 * [Inventory](https://github.com/CMPUT301F15T10/Exchange/wiki/Inventory-Use-Cases)
 * [Offline Behaviour](https://github.com/CMPUT301F15T10/Exchange/wiki/Offline-Behaviour-Use-Cases)
 * [Photographs of Items](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
+* [Sharing](https://github.com/CMPUT301F15T10/Exchange/wiki/Sharing)
