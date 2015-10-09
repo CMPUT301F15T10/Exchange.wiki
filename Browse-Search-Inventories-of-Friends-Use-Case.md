@@ -1,0 +1,158 @@
+**Use Case**: "SearchFriendInventory"
+
+**Participating Actors**: Borrower
+
+**Goal**: search the inventories of my friends
+
+**Trigger**: User click on the view inventories option of a friend.
+
+**Precondition**: user get a list of friend
+
+**Postcondition**: user's friend's inventory list is shown.
+
+**Basic Flow**:
+
+1. borrower click on the browse/search People button from the main page
+
+2. borrower long click the name of a friend after you get the the list of friends
+
+3. system prompt option button
+
+4. borrower choose the view inventory option
+
+
+
+**Exceptions**:
+
+2.1. user have no fiends
+
+2.2 user's friends has no inventory
+
+2.3 all the inventory of friends are not visible
+
+************************************************************************************************************
+
+**Use Case**: "SearchFriendInventoryByCategory"
+
+**Participating Actors**: Borrower
+
+**Goal**: As an borrower, I want to search/browse the inventories of my friends by category.
+
+**Trigger**: borrower choose the sort by option "category"
+
+**Precondition**: borrower has a list of his friends' inventories.
+
+**Postcondition**: borrower's friend's inventory list is shown by category now
+
+
+**Basic Flow**:
+
+1. borrower click on the browse/search People button from the main page
+
+2. borrower long click the name of a friend after you get the the list of friends
+
+3. system prompt option button
+
+4. borrower choose the view inventory option
+
+5. borrower click the the "sort by" option button
+
+6. borrower choose the category option
+
+
+
+**Exceptions**:
+
+4. there are no inventory for this friend
+
+5. no category you could choose
+
+6.1 no matched category
+
+6.2 no inventory for one category
+
+************************************************************************************************
+
+**Use Case**: "SearchFriendInventoryByText"
+
+**Participating Actors**: Borrower
+
+**Goal**: As an borrower, I want to search/browse the inventories of my friends by category.
+
+**Trigger**: borrower choose the sort by option "text"
+
+**Precondition**: borrower has a list of his friends' inventories.
+
+**Postcondition**: borrower's friend's inventory list is shown matched to a specific text
+
+
+**Basic Flow**:
+
+1. borrower click on the browse/search People button from the main page
+
+2. borrower long click the name of a friend after you get the the list of friends
+
+3. system prompt option button
+
+4. borrower choose the view inventory option
+
+5. borrower click the the "sort by" option button
+
+6. borrower choose the text option
+
+7. system prompt a text-in bar
+
+8. borrower insert the text he want to search by
+
+9. system shown a list matched the text
+
+
+
+**Exceptions**:
+
+1.there are no inventory for this friend
+
+8. the text is not matched
+
+8.1 system prompt an message and prompt a new text-in bar
+
+*********************************************************************************
+
+**Use Case**: "SetInventoryBrowseable"
+
+**Participating Actors**: owner
+
+**Goal**: As an owner, any of my publicly shared items will be browseable / searchable by my friends.
+
+**Trigger**: owner click on the option button "browseable"
+
+**Precondition**: owner has an item which is not clear if it is browseable
+
+**Postcondition**: an item is edited if it is browseable
+
+
+**Basic Flow**:
+
+1. owner click "view my Inventory" button in the main page
+
+2. system shown the list of your inventory
+
+3. owner long click the one item in the inventory
+
+4. system prompt an option and ask what you want for this item
+
+5  owner choose the edit item option
+
+6. owner click the browseable option bar
+
+9 owner choose if it is browseable 
+
+
+**Exceptions**:
+
+1.there are no inventory of your own
+
+6. the "browseable" property is already selected
+
+**Test case**
+[Link to JAVA](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/BrowseTest.java)
