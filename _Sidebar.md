@@ -1,4 +1,5 @@
 # Main
+[Glossary](https://github.com/CMPUT301F15T10/Exchange/wiki/Glossary)  
 [LICENSE](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
 
 # Major UI and Storyboards
