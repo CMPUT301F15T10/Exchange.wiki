@@ -16,7 +16,6 @@ Inventory Team:
 * Kalvin
 * Hang 
 * Kaleb 
-* Charles
 
 
 **Milestone Goals:**
