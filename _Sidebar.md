@@ -23,7 +23,7 @@
 * [Offline Behaviour](https://github.com/CMPUT301F15T10/Exchange/wiki/Offline-Behaviour-Use-Cases)
 * [Photographs of Items](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
 * [Sharing](https://github.com/CMPUT301F15T10/Exchange/wiki/Sharing)
-* [Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Friends)
 
 ## User Stories
 * [US01.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.01.01)-User-Story--Use-Case-Dissection)  
