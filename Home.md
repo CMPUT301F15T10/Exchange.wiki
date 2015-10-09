@@ -10,7 +10,7 @@ We are a team of 7 members:
 * Hang 
 * Kaleb 
 
-Everything you need can be access from the table on the right-hand side.
+Everything you need can be accessed from the table on the right-hand side.
 
 **Milestone Goals:**
 Our release planning can be found by [clicking here](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning).
