@@ -40,6 +40,20 @@ _Constraints:_
 `	1. User uploads image in correct format
 `
 
+_Test Code:_
+ 
+`// testing case US06.01.01`
+
+`// goal: attach photo to items`
+
+`public void testAttachPhoto() {`
+
+	ItemList item = new ItemList;
+	item.add(photo); // in build, call testImageSize() here
+	assertSame(item.getPhoto(), photo);
+
+`}`
+
 ***
 **US06.02.01**
 ***
@@ -106,6 +120,20 @@ _Constraints:_
 
 	`1. Image exists `
 
+_Test Code:_
+
+`// testing case US06.03.01`
+
+`// goal: Delete photo`
+
+`public void testDeletePhoto() {`
+
+	ItemList item = new ItemList;
+	item.delete(photo);
+	assertThat(item.getPhoto(), false);
+`}`
+
+
 
 ***
 **US06.04.01**
@@ -135,6 +163,21 @@ _Exceptions:_
 _Constraints_:
  
         1. Image must be under 65536 bytes
+
+_Test Code:_
+
+`// testing case US06.04.01`
+
+`// goal: Image file less than 65536 bytes`
+
+`public void testImageSize() {`
+	
+	final int MAXSIZE = 65536;
+	ItemList item = new ItemList;
+	item.add(photo);
+	assert(item.imageSize <= MAXSIZE - 1);
+	
+`}`
 
 
 ***
