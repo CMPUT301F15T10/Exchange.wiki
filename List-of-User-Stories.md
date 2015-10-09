@@ -29,5 +29,8 @@
 * [US04.07.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
 * [US04.08.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
 * [US04.09.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US09.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US09.01.01)
+* [US09.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US09.02.01)
+* [US09.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US09.03.01)
 * [US10.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Configuration-(US10.01.01))
 * [US10.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Edit-Profile-(US10.02.01))
