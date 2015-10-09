@@ -29,10 +29,10 @@
 
 **Exceptions**:
 
-1. there are no inventory for this friend
+4. there are no inventory for this friend
 
-2. no category you could choose
+5. no category you could choose
 
-3. no matched category
+6.1 no matched category
 
-4. mo inventory for one category
+6.2 mo inventory for one category
