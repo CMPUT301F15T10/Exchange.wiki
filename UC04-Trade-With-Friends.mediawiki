@@ -1,4 +1,4 @@
-US04.05.01 done
+=UC04 Trade With Friends=
 
 ==US04.01.01==
 {|
@@ -29,7 +29,7 @@ US04.05.01 done
 5. System displays a list of friends <br />
 6. User types the name in search bar <br />
 7. System looks for a specific person corresponding to that name <br />
-8. If that person is a friend, then the name is on the scrollable list < br />
+8. If that person is a friend, then the name is on the scrollable list <br />
 9. System displays that person on the scrollable list <br />
 10. User clicks on friends entry <br />
 11. System shows a popup window, with option of selecting trade with him/her <br />
@@ -207,13 +207,15 @@ US04.05.01 done
 || Trade cancelled
 |-
 |Basic Flow
-|| In trade activity, user can click Delete button to delete the trade
-1. User cancel the trade when composing that trade <br />
-2. System deletes the trade and tells the other user that the trade terminated
+|| 1. In Current Trade activity, user can click Delete button to delete the trade <br />
+2. System shows a pop up window where user can confirm the deletion <br />
+3. User confirms the deletion <br />
+4. System deletes the trade
 |-
 |Exceptions
 ||
 |}
+* Note: Basic Flow 4: notify the other person about the deletion made by the other user ?
 
 ==US04.07.01==
 {|
@@ -237,17 +239,9 @@ US04.05.01 done
 || Both owner and borrower get an email about the trade details
 |-
 |Basic Flow
-||User click the confirm button on the trade activity
-System popups box -> email will be sent to both parties, do you want to add any comments -> yes/no
-User hits yes
-System opens the email app
-user can type their comments
-
-1. User as an owner accepts the trade <br />
-2. System record the trade details, including the relevant information about the items <br />
-3. User as an owner comments on how to proceed the trade <br />
-4. System sends and email about the trade details and the owner's comments
-
+||1. User click the confirm button on the Current Trade activity <br />
+2. System shows a pop up window that informs the user that the email will be sent to both parties, and then opens an email app <br />
+3. User can type their comments about the current trade they have and send an email
 |-
 |Exceptions
 || User has not set up their email account yet
@@ -275,14 +269,12 @@ user can type their comments
 ||
 |-
 |Basic Flow
-||User enters the trade manager activity from the home activity
-User can press the current Trade button if they want to view the current trade activity
-The current trade shows up
-User can press the past trade if they want to     past
-    past shows up
-
-
- 1. System displays the trade history
+||1. User enters the Trade Manager activity from the home activity <br />
+2. System directs user to the Trade Manager activity <br />
+3. User can press the My Current Trade button if they want to view the current trade activity <br />
+4. System directs user to the MY Current Trade activity and displays the current trade list<br />
+5. User can press the My Past Trade button (inside the Trade Manager activity) if they want to view the past trade activity <br />
+6. System directs user to the My Past Trade activity and displays the history
 |-
 |Exceptions
 || 1. No trade was made before
@@ -310,13 +302,26 @@ User can press the past trade if they want to     past
 ||
 |-
 |Basic Flow
-|| Follow steps 04.08
-In addition to that, user can select the view option where to view the their offer or the trade offers to them.
-
-1. System displays the trade history that separated into two parts - My trade offers and Trades that offered to me
+||1. User enters the Trade Manager activity from the home activity <br />
+2. System directs user to the Trade Manager activity <br />
+3. User can press the My Current Trade button if they want to view the current trade activity <br />
+4. System directs user to the MY Current Trade activity and displays the current trade list<br />
+5. User can select View My Offer to view their offers <br />
+6. System displays the current trade list where the user offers a trade <br />
+7. User can select View Trades Offered to Me <br />
+8. System displays the current trade list where trades are offered to the user <br />
+9. User can press the My Past Trade button (inside the Trade Manager activity) if they want to view the past trade activity <br />
+10. System directs user to the My Past Trade activity and displays the history <br />
+11. User can press the View My Offer button to view their offers <br />
+12. System displays the past trade list where the trades were offered by the user <br />
+13. User can press the View Trades Offered to Me to see the incoming trades in the past <br />
+14. System displays the past trade list where the trades were offered to the user
 |-
 |Exceptions
 || 1. No trade was made before <br />
-No trades that involves me as an owner <br />
-No trades that involves me as a borrower
+8. No trades that involves me as a borrower <br />
+10. No trades that involves me as an owner <br />
+12. No trades that involves me as a borrower <br />
+14. No trades that involves me as an owner
 |}
+* Note Basic Flow 5, 7, 11, 13: button names are subject to change
