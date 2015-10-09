@@ -24,8 +24,8 @@
 * [Photographs of Items](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
 * [Sharing](https://github.com/CMPUT301F15T10/Exchange/wiki/Sharing)
 * [Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Friends)
-* [Configuration](https://github.com/CMPUT301F15T10/Exchange/wiki/US10.01.01)
-* [Edit Profile](https://github.com/CMPUT301F15T10/Exchange/wiki/US10.02.01)
+* [Configuration](https://github.com/CMPUT301F15T10/Exchange/wiki/Configuration-(US10.01.01))
+* [Edit Profile](https://github.com/CMPUT301F15T10/Exchange/wiki/Edit-Profile-(US10.02.01))
 
 ## User Stories
 * [US01.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.01.01)-User-Story--Use-Case-Dissection)  
@@ -58,5 +58,5 @@
 * [US04.07.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
 * [US04.08.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
 * [US04.09.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
-* [US10.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US10.01.01)
-* [US10.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US10.02.01)
+* [US10.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Configuration-(US10.01.01))
+* [US10.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Edit-Profile-(US10.02.01))
