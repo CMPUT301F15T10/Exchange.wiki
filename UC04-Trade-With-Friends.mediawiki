@@ -1,4 +1,5 @@
 =UC04 Trade With Friends=
+* Note that all functions call construction(). The function construction() can be found at the bottom. Replace construction() with the code at the when testing
 
 ==US04.01.01==
 {|
@@ -59,8 +60,13 @@
 |}
 * Note: In Basic Flow 18, user can only select one item from their friends' inventory for now
 
-===Test Code US04.01.01===
-
+====Test Code US04.01.01====
+    public void tradeWithFriendTest() {
+        construction();
+        TradeActivity myTrade = new TradeActivity();
+        myTrade.trade();
+        myTrade.saveTrade();
+    }
 
 
 ==US04.02.01==
@@ -90,6 +96,14 @@
 |Exceptions
 ||
 |}
+
+====Test Code US04.02.01====
+    public void notificationTest() {
+        construction();
+        TradeActivity myTrade = new TradeActivity();
+        myTrade.trade();
+        myTrade.notification();
+    }
 
 ==US04.03.01==
 {|
@@ -125,6 +139,15 @@
 ||
 |}
 
+====Test Code US04.03.01====
+    public void declineTradeTest() {
+        construction();
+        TradeActivity myTrade = new TradeActivity();
+        myTrade.trade();
+        myTrade.declineTrade();
+        // do we need to save the trade history
+    }
+
 ==US04.04.01==
 {|
 |-
@@ -154,6 +177,17 @@
 |Exceptions
 || Similar exception as in making a trade
 |}
+
+====Test Code US04.04.01====
+    public void counterTradeTest() {
+        construction();
+        TradeActivity myTrade = new TradeActivity();
+        myTrade.trade();
+        myTrade.declineTrade();
+        myTrade.counterTrade(); // if counterTrade() is called inside the declineTrade(), then it
+                                // is not necessary to call counterTrade() here
+    }
+
 
 ==US04.05.01==
 {|
@@ -189,6 +223,16 @@
 ||
 |}
 
+====Test Code US04.05.01====
+    public void editTradeTest() {
+        construction();
+        TradeActivity myTrade = new TradeActivity();
+        myTrade.trade();
+        myTrade.editTrade();
+        myTrade.updateTrade();
+        myTrade.saveTrade();
+    }
+
 ==US04.06.01==
 {|
 |-
@@ -221,6 +265,14 @@
 |}
 * Note: Basic Flow 4: notify the other person about the deletion made by the other user ?
 
+====Test Code US04.06.01====
+    public void deleteTradeTest() {
+        construction();
+        TradeActivity myTrade = new TradeActivity();
+        myTrade.trade();
+        myTrade.deleteTrade();
+    }
+
 ==US04.07.01==
 {|
 |-
@@ -250,6 +302,14 @@
 |Exceptions
 || User has not set up their email account yet
 |}
+
+====Test Code US04.07.01====
+    public void emailTradeTest() {
+        construction();
+        TradeActivity myTrade = new TradeActivity();
+        myTrade.trade();
+        myTrade.emailTrade();
+    }
 
 ==US04.08.01==
 {|
@@ -329,3 +389,13 @@
 14. No trades that involves me as an owner
 |}
 * Note Basic Flow 5, 7, 11, 13: button names are subject to change
+
+====Test Code US04.08.01 US04.09.01====
+    public void viewHistoryTest() {
+        construction();
+        TradeManager tradeManager = new TradeManager();
+        tradeManager.viewCurrnetTrade();
+        tradeManager.viewPastTrade();
+    }
+
+* Note that all functions call construction(). The function construction() can be found below. Replace construction() with the following code when testing
