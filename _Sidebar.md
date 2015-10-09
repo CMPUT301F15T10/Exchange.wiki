@@ -17,13 +17,13 @@
 [Trading](https://github.com/CMPUT301F15T10/Exchange/wiki/Trading-Storyboard)
 
 ## User Stories
-[US01.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.01.01)-User-Story--Use-Case-Dissection)
-[US01.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.02.01)-User-Story-Use-Case-Dissection)
-[US01.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.03.01)-User-Story-Use-Case-Dissection)
-[US03.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.01)
-[US03.01.02](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.02)
-[US03.01.03](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.03)
-[US03.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.02.01)
+[US01.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.01.01)-User-Story--Use-Case-Dissection)  
+[US01.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.02.01)-User-Story-Use-Case-Dissection)  
+[US01.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.03.01)-User-Story-Use-Case-Dissection)  
+[US03.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.01)  
+[US03.01.02](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.02)  
+[US03.01.03](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.03)  
+[US03.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.02.01)  
 
 ## Use Cases
-[Browse Search Inventories of Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-Search-Inventories-of-Friends-Use-Case)
+[Browse Search Inventories of Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-Search-Inventories-of-Friends-Use-Case)  
