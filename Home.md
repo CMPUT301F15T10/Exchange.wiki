@@ -19,7 +19,7 @@ Inventory Team:
 
 
 **Milestone Goals:**
-Our release planning can be found by [clicking here]([Release Planning](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning)).
+Our release planning can be found by [clicking here](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning).
 
 -----------------------------
 
