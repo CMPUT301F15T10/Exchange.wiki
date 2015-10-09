@@ -1,5 +1,5 @@
 =UC04 Trade With Friends=
-* Note that all functions call construction(). The function construction() can be found at the bottom. Replace construction() with the code at the when testing
+* Note that all functions call construction(). The function construction() can be found at the bottom. Replace construction() with the code at the bottom when testing
 
 ==Full Test Code==
 https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/TradeWithFriendsTest.java
