@@ -4,11 +4,11 @@
 [Competitive Products](https://github.com/CMPUT301F15T10/Exchange/wiki/Competitive-Products)  
 [LICENSE](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
 
-# Major UI and Storyboards
-## Diagram
+## Major UI and Storyboards
+### Diagram
 [UI Diagram](https://github.com/CMPUT301F15T10/Exchange/wiki/UI-Diagram)  
 
-## Storyboards
+### Storyboards
 [Adding an Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Adding-an-Item-Storyboard)  
 [Adding a Friend](https://github.com/CMPUT301F15T10/Exchange/wiki/Adding-a-Friend-Storyboard)  
 [Editing a Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Editing-a-Item-Storyboard)  
