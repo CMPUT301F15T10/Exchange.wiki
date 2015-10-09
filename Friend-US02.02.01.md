@@ -12,8 +12,14 @@
 
 **Basic Flow**:
 
-1. User click "add a friend" button
-2. System Returns a Prompt, asking for Name, or ID.
+1. User click "view/search person" button main page
+2. System jumps to search activity and returns a Prompt, asking for Name, or ID.
 3. User Enters Information, and click confirm
-4. Friend is added in the User's friendlist
-5. System refresh friendlist displayed on friend page
+4. system display all members are founded
+5. user click person entry
+6. system ask if user want to add him/her as a friends
+7. user confirms
+8. person is added to friendslist
+
+**Exception**
+user aborts adding while searching
