@@ -26,11 +26,11 @@
 
 **Exceptions**:
 
-2.1. user have no fiends
+3. user have no fiends
 
-2.2 user's friends has no inventory
+5. user's friends has no inventory
 
-2.3 all the inventory of friends are not visible
+5. all the inventory of friends are not visible
 
 ************************************************************************************************************
 
@@ -59,7 +59,7 @@
 
 5. borrower choose the view inventory option
 
-6. borrower click the the "sort by" option button
+6. borrower click the the "search by" option button
 
 7. borrower choose the category option
 
@@ -67,13 +67,13 @@
 
 **Exceptions**:
 
-4. there are no inventory for this friend
+5. there are no inventory for this friend
 
-5. no category you could choose
+7. no category you could choose
 
-6.1 no matched category
+7. no matched category
 
-6.2 no inventory for one category
+7. no inventory for one category
 
 ************************************************************************************************
 
@@ -116,11 +116,11 @@
 
 **Exceptions**:
 
-1.there are no inventory for this friend
+4.there are no inventory for this friend
 
-8. the text is not matched
+9. the text is not matched
 
-8.1 system prompt an message and prompt a new text-in bar
+9.1 system prompt an message and prompt a new text-in bar
 
 *********************************************************************************
 
@@ -147,11 +147,11 @@
 
 4. system prompt an option and ask what you want for this item
 
-5  owner choose the edit item option
+5.  owner choose the edit item option
 
 6. owner click the browseable option bar
 
-9 owner choose if it is browseable 
+7. owner choose if it is browseable 
 
 
 **Exceptions**:
