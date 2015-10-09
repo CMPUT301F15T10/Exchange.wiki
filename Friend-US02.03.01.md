@@ -12,8 +12,12 @@
 
 **Basic Flow**:
 
-1. in friendlist page user click "option" button
-2. User click "delete" button
-3. System Returns a Prompt, asking to confirm
-4. User confirms
-5. System remove friends from friendlist and refresh screen
+1. user click a person entry in viewperson activity
+2. system pops up a option bar
+3. user click "delete" button
+4. System Returns a Prompt, asking to confirm
+5. User confirms
+6. System remove friends from friendlist and refresh screen
+
+**Exception**:
+User click "cancel" for promopt
