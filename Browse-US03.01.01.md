@@ -12,9 +12,15 @@
 
 **Basic Flow**:
 
-1. user long click the name of a friend
+1. borrower click on the browse/search People button from the main page
 
-2. choose the view inventory option
+2. borrower long click the name of a friend after you get the the list of friends
+
+3. system prompt option button
+
+4. borrower choose the view inventory option
+
+
 
 **Exceptions**:
 
