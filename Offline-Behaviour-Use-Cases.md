@@ -50,7 +50,7 @@
 
 1 User takes the same steps as in the case of "Add Inventory Item offline" to gain access and get inside Inventory page
 
-2 Once Inside Inventory Page, the user follows the steps described at deleting items from inventory
+2 Once Inside Inventory Page, the user follows the steps described at deleting items from inventory(https://github.com/CMPUT301F15T10/Exchange/wiki/US01.05.01)
 
 **Exceptions**:
 
@@ -106,11 +106,10 @@
 
 **Basic Flow**:
 
-1 User takes the same steps as in the case of "Add Inventory Item offline" to gain access and follows the standard procedure for initiating a trade request.
+1 User takes the same steps as in the case of "Add Inventory Item offline" to gain access and follows the standard procedure for initiating a trade request. ( see use case based on US04.01.01 from https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
 
 **Exceptions**:
 
 1) Unable to access friend's inventory
 
 1a Similar Exception happens as in the case of viewing Friend's inventory offline.
-
