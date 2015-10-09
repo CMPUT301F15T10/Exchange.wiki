@@ -59,6 +59,10 @@
 |}
 * Note: In Basic Flow 18, user can only select one item from their friends' inventory for now
 
+===Test Code US04.01.01===
+
+
+
 ==US04.02.01==
 {|
 |-
