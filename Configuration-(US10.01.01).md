@@ -15,3 +15,5 @@ Basic Flow:
 User prompts System to Edit Configuration
 User Selects Configuration 
 Setting Data is Stored in the User's Configuration
+
+Test Cases: https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ConfigTest.java
