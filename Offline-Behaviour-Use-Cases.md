@@ -1,3 +1,8 @@
+Test Cases Found Here: https://github.com/CMPUT301F15T10/Exchange/wiki/Offline-Behaviour-Test-Cases
+
+*** 
+
+
 **Use Case**: "Add Inventory Item offline"
 
 **Participating Actors**: User
