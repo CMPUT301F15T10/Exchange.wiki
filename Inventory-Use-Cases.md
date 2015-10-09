@@ -1,3 +1,7 @@
+Test Cases: https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/InventoryTest.java
+
+***
+
 USE CASE **Owner Views Inventory**
 
 Main actors: Owner
@@ -77,4 +81,3 @@ Basic Flow:
 * Data is Stored in the User's Inventory
 
 ----------------------------------------------------
-
