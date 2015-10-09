@@ -24,6 +24,11 @@
 * [US03.01.02](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.02)  
 * [US03.01.03](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.03)  
 * [US03.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.02.01)  
+* [US02.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Friend-US02.01.01)
+* [US02.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Friend-US02.02.01)
+* [US02.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Friend-US02.03.01)
+* [US02.04.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Friend-US02.04.01)
+* [US02.05.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Friend-US02.05.01)
 
 ## Use Cases
 * [Browse Search Inventories of Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-Search-Inventories-of-Friends-Use-Case)  
