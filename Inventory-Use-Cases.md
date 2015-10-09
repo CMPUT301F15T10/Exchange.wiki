@@ -14,6 +14,7 @@ Basic Flow:
 * System Returns a Prompt, asking for Name, Quantity, Quality, And Category
 * User Enters Information
 * Data is Stored in the User's Inventory
+
 -----------------------------------------
 USE CASE **Owner Removes Items**
 
@@ -38,6 +39,7 @@ Basic Flow:
 3) User Selects No
 
    3.2) Data Prompt is removed and Data is NOT removed.
+
 ----------------------------------------------------
 USE CASE **Owner Updates Item**
 
@@ -55,4 +57,6 @@ Basic Flow:
 * System Returns a Prompt, asking for Name, Quantity, Quality, And Category
 * User Enters Information
 * Data is Stored in the User's Inventory
+
+----------------------------------------------------
 
