@@ -14,6 +14,6 @@
 
 1. user click a person entry in viewperson activity
 2. system pops up option bar
-3. "viewprofile"
+3. user click "viewprofile"
 4. System pops up a new activity
 5. System display my contact information and city in new activity
