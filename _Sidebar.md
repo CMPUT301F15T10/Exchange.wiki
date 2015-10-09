@@ -4,4 +4,6 @@
 
 ## Storyboards
 [Adding an Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Adding-an-Item-Storyboard)  
-[Adding a Friend](https://github.com/CMPUT301F15T10/Exchange/wiki/Adding-a-Friend-Storyboard)
+[Adding a Friend](https://github.com/CMPUT301F15T10/Exchange/wiki/Adding-a-Friend-Storyboard)  
+[Editing a Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Editing-a-Item-Storyboard)  
+[Logging In](https://github.com/CMPUT301F15T10/Exchange/wiki/Logging-In-Storyboard)  
