@@ -12,7 +12,8 @@
 
 **Basic Flow**:
 
-1. User click "view my profile" button in "option" 
-2. System view Object "me" and read my contact information and city
-3. System pops up a new activity
-4. System display my contact information and city in new activity
+1. user click a person entry in viewperson activity
+2. system pops up option bar
+3. "viewprofile"
+4. System pops up a new activity
+5. System display my contact information and city in new activity
