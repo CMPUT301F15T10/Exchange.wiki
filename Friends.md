@@ -1,3 +1,5 @@
+[Link to test cases](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/Friendtest.java)
+
 **USE CASE username**
 
 **Main actors**: Owner
@@ -122,5 +124,3 @@ User click "cancel" for promopt
 3. user click "viewprofile"
 4. System pops up a new activity
 5. System display my contact information and city in new activity
-
-[Link to test cases](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/Friendtest.java)
