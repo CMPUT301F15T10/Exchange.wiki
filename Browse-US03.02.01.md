@@ -34,4 +34,5 @@
 
 6. the "browseable" property is already selected
 
-test case for US.01.03.01[Link to JAVA](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/BrowseTest.java)
+**Test case**
+[Link to JAVA](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/BrowseTest.java)
