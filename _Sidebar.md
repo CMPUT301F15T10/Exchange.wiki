@@ -26,3 +26,6 @@
 * [Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Friends)
 * [Configuration](https://github.com/CMPUT301F15T10/Exchange/wiki/Configuration-(US10.01.01))
 * [Edit Profile](https://github.com/CMPUT301F15T10/Exchange/wiki/Edit-Profile-(US10.02.01))
+
+## User Stories
+[List of User Stories](https://github.com/CMPUT301F15T10/Exchange/wiki/List-of-User-Stories)
