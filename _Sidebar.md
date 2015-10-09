@@ -17,10 +17,22 @@
 * [Removing an Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Removing-Item-Storyboard)  
 * [Trading](https://github.com/CMPUT301F15T10/Exchange/wiki/Trading-Storyboard)
 
+## Use Cases
+* [Browse Search Inventories of Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-Search-Inventories-of-Friends-Use-Case)  
+* [Inventory](https://github.com/CMPUT301F15T10/Exchange/wiki/Inventory-Use-Cases)
+* [Offline Behaviour](https://github.com/CMPUT301F15T10/Exchange/wiki/Offline-Behaviour-Use-Cases)
+* [Photographs of Items](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
+* [Sharing](https://github.com/CMPUT301F15T10/Exchange/wiki/Sharing)
+* [Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+
 ## User Stories
 * [US01.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.01.01)-User-Story--Use-Case-Dissection)  
 * [US01.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.02.01)-User-Story-Use-Case-Dissection)  
-* [US01.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.03.01)-User-Story-Use-Case-Dissection)  
+* [US01.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/(US01.03.01)-User-Story-Use-Case-Dissection) 
+* [US01.04.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US01.04.01) 
+* [US01.05.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US01.05.01)
+* [US01.06.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US01.06.01)
+* [US01.07.01](https://github.com/CMPUT301F15T10/Exchange/wiki/US01.07.01)
 * [US03.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.01)  
 * [US03.01.02](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.02)  
 * [US03.01.03](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-US03.01.03)  
@@ -35,12 +47,12 @@
 * [US06.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
 * [US06.04.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
 * [US06.05.01](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
-
-
-## Use Cases
-* [Browse Search Inventories of Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-Search-Inventories-of-Friends-Use-Case)  
-* [Inventory](https://github.com/CMPUT301F15T10/Exchange/wiki/Inventory-Use-Cases)
-* [Offline Behaviour](https://github.com/CMPUT301F15T10/Exchange/wiki/Offline-Behaviour-Use-Cases)
-* [Photographs of Items](https://github.com/CMPUT301F15T10/Exchange/wiki/Photographs-of-Items)
-* [Sharing](https://github.com/CMPUT301F15T10/Exchange/wiki/Sharing)
-* [Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Friends)
+* [US04.01.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.02.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.03.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.04.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.05.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.06.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.07.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.08.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
+* [US04.09.01](https://github.com/CMPUT301F15T10/Exchange/wiki/UC04-Trade-With-Friends)
