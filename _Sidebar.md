@@ -1,4 +1,5 @@
 # Main
+[Home](https://github.com/CMPUT301F15T10/Exchange/wiki)  
 [Glossary](https://github.com/CMPUT301F15T10/Exchange/wiki/Glossary)  
 [Competitive Products](https://github.com/CMPUT301F15T10/Exchange/wiki/Competitive-Products)  
 [LICENSE](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
