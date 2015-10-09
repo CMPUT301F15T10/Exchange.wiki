@@ -29,3 +29,5 @@ Inventory Team:
 1. Project Part 5: Serialization, Online integration and Offline Behavior. UI Beautification, Complete code audit. Passing of ALL test cases in all classes. General Options and settings will be completed as part of the UI beautification. 
 
 -----------------------------
+
+Project is licensed under: [GPL V3](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
