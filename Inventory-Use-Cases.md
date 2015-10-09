@@ -1,3 +1,21 @@
+USE CASE **Owner Views Inventory**
+
+Main actors: Owner
+
+Goal: Retrieve a List of Items (Books) in the Inventory
+
+Precondition: User Has an Inventory that Contains Items
+
+Postcondition: The User's Inventory is Returned
+
+Basic Flow:
+
+* Owner prompts System to View Inventory
+* System Returns a View containing the Owner's Inventory.
+
+-----------------------------------------------
+
+
 USE CASE **Owner Adds Item**
 
 Main actors: Owner
