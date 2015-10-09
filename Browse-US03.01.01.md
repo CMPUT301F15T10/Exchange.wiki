@@ -24,8 +24,8 @@
 
 **Exceptions**:
 
-1. user have no fiends
+2.1. user have no fiends
 
-2. user's friends has no inventory
+2.2 user's friends has no inventory
 
-3. all the inventory of friends are not visible
+2.3 all the inventory of friends are not visible
