@@ -27,3 +27,4 @@
 
 ## Use Cases
 * [Browse Search Inventories of Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Browse-Search-Inventories-of-Friends-Use-Case)  
+* [Inventory](https://github.com/CMPUT301F15T10/Exchange/wiki/Inventory-Use-Cases)
