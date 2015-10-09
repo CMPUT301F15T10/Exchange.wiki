@@ -8,3 +8,4 @@
 [Editing a Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Editing-a-Item-Storyboard)  
 [Logging In](https://github.com/CMPUT301F15T10/Exchange/wiki/Logging-In-Storyboard)  
 [Removing an Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Removing-Item-Storyboard)
+[Trading](https://github.com/CMPUT301F15T10/Exchange/wiki/Trading-Storyboard)
