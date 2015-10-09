@@ -12,8 +12,9 @@
 
 **Basic Flow**: 
 
-1. User click "option" button of a friend
-2. User click "viewprofile" button
-3. System request information from "friend"
+1. user click a person entry in viewperson activity
+2. system pops up option bar
+3. user click "viewprofile"
 4. System pops up a new activity
-5. System display information
+5. System display my contact information and city in new activity
+
