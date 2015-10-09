@@ -1,22 +1,16 @@
 Welcome to the Exchange wiki!
 
-There are two Sub-teams:
-
-Inventory and Friends. 
-
-Rotating Current Code Quality Auditor: Chuck
-
-Friends Team: 
+We are a team of 7 members:
+ 
 * Yishuo
 * Touqir
 * Baihong
-
-Inventory Team:
-* Chuck
+* Charles
 * Kalvin
 * Hang 
 * Kaleb 
 
+Everything you need can be access from the table on the right-hand side.
 
 **Milestone Goals:**
 Our release planning can be found by [clicking here](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning).
