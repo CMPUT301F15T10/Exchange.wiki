@@ -14,7 +14,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
 |-
 |Participating Actors
-|| User as a borrower
+|| Borrower
 |-
 |Goal
 ||Offer a trade with a friend. One item from owner's inventory and 0 or more items from the borrower's inventory.
@@ -85,7 +85,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As an owner, when a borrower offers a trade I will be notified of the trade.
 |- 
 |Participating Actors
-|| Trade Manager
+|| Owner
 |-
 |Goal
 || As a Trade Manager, I want to send notification to user when there is an incoming trade
@@ -124,7 +124,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As an owner, I can accept or decline a trade.
 |-
 |Participating Actors
-|| User
+|| Owner
 |-
 |Goal
 || As and owner, I can accept or decline a trade
@@ -170,7 +170,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
 |-
 |Participating Actors
-|| User
+|| Owner
 |-
 |Goal
 || Offer a counter trade if they reject a trade
@@ -214,7 +214,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
 |-
 |Participating Actors
-|| User
+|| Borrower and Owner
 |-
 |Goal
 || Edit the trade
@@ -261,7 +261,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As a borrower, when composing a trade or counter-trade I can delete the trade
 |-
 |Participating Actors
-|| User
+|| Borrower
 |-
 |Goal
 || Cancel the trade
@@ -304,7 +304,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 |-
 |Participating Actors
-|| System
+|| Owner
 |-
 |Goal
 || Both owner and borrower get an email about the trade details. Owner can comment on how to proceed the trade
@@ -345,7 +345,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As an owner or borrower, I can browse all past and current trades involving me.
 |-
 |Participating Actors
-|| User
+|| Borrower and Owner
 |-
 |Goal
 || View the trades history that involves me
@@ -381,7 +381,7 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
 || As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 |-
 |Participating Actors
-|| User
+|| Borrower and Owner
 |-
 |Goal
 || View the trade history that separated into my trade offers and trades that offered to me 
