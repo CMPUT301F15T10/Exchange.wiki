@@ -429,3 +429,37 @@ https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/
     }
 
 * Note that all functions call construction(). The function construction() can be found below. Replace construction() with the following code when testing
+    public void construction() {
+        bookName = "My Book";
+        genreID = 1;
+        condition = 2;
+        isListed = Boolean.TRUE;
+
+        // set up borrower
+        myInventory = new Inventory();
+        myBook = new Book(bookName, genreID, condition, isListed);
+        myInventory.add(myBook); // might do it couple times
+
+        // add one friend to the friend list
+        name = "Friends Name";
+        ID = 1;
+        userName = "Friends User Name";
+        email = "friends@ualberta.ca";
+        myPerson = new Person(name, ID, userName, email);
+        myFriend = new Friend();
+        myFriend.add(myPerson);
+
+        String myFriendname = "Firends Name";
+
+        // search a friend in borrower's friends list
+        temp = myFriend.searchFriend(myFriendname);
+        assertTrue(temp); // assume that friend is in that firend list
+
+        // set up friend
+        Inventory firendInventory = new Inventory();
+        bookName = "Friend's Book";
+        genreID = 1;
+        condition = 2;
+        isListed = Boolean.TRUE;
+        friendBook = new Book(bookName, genreID, condition, isListed);
+        firendInventory.add(friendBook);
