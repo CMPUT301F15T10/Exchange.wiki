@@ -1,4 +1,4 @@
-**Use Case**: "SearchFriendInventory"
+**Use Case**: "Owner Searches a Friend's Inventory"
 
 **Participating Actors**: Borrower
 
