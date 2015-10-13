@@ -40,19 +40,6 @@ _Constraints:_
 `	1. User uploads image in correct format
 `
 
-_Test Code:_
- 
-`// testing case US06.01.01`
-
-`// goal: attach photo to items`
-
-`public void testAttachPhoto() {`
-
-	ItemList item = new ItemList;
-	item.add(photo); // in build, call testImageSize() here
-	assertSame(item.getPhoto(), photo);
-
-`}`
 
 ***
 **US06.02.01**
@@ -119,19 +106,6 @@ _Exceptions:_
 _Constraints:_
 
 	`1. Image exists `
-
-_Test Code:_
-
-`// testing case US06.03.01`
-
-`// goal: Delete photo`
-
-`public void testDeletePhoto() {`
-
-	ItemList item = new ItemList;
-	item.delete(photo);
-	assertThat(item.getPhoto(), false);
-`}`
 
 
 
