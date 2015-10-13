@@ -138,22 +138,6 @@ _Constraints_:
  
         1. Image must be under 65536 bytes
 
-_Test Code:_
-
-`// testing case US06.04.01`
-
-`// goal: Image file less than 65536 bytes`
-
-`public void testImageSize() {`
-	
-	final int MAXSIZE = 65536;
-	ItemList item = new ItemList;
-	item.add(photo);
-	assert(item.imageSize <= MAXSIZE - 1);
-	
-`}`
-
-
 ***
 **US06.05.01**
 ***
