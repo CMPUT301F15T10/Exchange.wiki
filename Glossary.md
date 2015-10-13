@@ -11,4 +11,4 @@
 **Friend**: A user that is connected to the Owner through a Friendslist.
 
 
-
+**Photo**: User uploaded photograph, usually png or jpeg. 
