@@ -298,20 +298,12 @@ Similar exception as in making a trade
 
 ************************************************************************************************************
 
-==US04.09.01==
-{|
-|-
-|Use Case
-||Browse History Advanced
-|-
-|User Stories
-|| As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
-|-
-|Participating Actors
-|| Borrower and Owner
-|-
-|Goal
-|| View the trade history that separated into my trade offers and trades that offered to me 
+
+**Use Case**: Browse History Advanced
+
+**Participating Actors**: Borrower and Owner
+
+**Goal**: View the trade history that separated into my trade offers and trades that offered to me 
 |-
 |Trigger
 || User wants to view their past trade history. User pressed the My past trade button or My Current Trades button. User has an option
@@ -346,42 +338,3 @@ Similar exception as in making a trade
 14. No trades that involves me as an owner
 |}
 * Note Basic Flow 5, 7, 11, 13: button names are subject to change
-
-====Test Code US04.08.01 US04.09.01====
-    public void viewHistoryTest() {
-        construction();
-        TradeManager tradeManager = new TradeManager();
-        tradeManager.viewCurrnetTrade();
-        tradeManager.viewPastTrade();
-    }
-
-* Note that all functions call construction(). The function construction() can be found below. Replace construction() with the following code when testing
-    public void construction() {
-        bookName = "My Book";
-        genreID = 1;
-        condition = 2;
-        isListed = Boolean.TRUE;
-        // set up borrower
-        myInventory = new Inventory();
-        myBook = new Book(bookName, genreID, condition, isListed);
-        myInventory.add(myBook); // might do it couple times
-        // add one friend to the friend list
-        name = "Friends Name";
-        ID = 1;
-        userName = "Friends User Name";
-        email = "friends@ualberta.ca";
-        myPerson = new Person(name, ID, userName, email);
-        myFriend = new Friend();
-        myFriend.add(myPerson);
-        String myFriendname = "Firends Name";
-        // search a friend in borrower's friends list
-        temp = myFriend.searchFriend(myFriendname);
-        assertTrue(temp); // assume that friend is in that firend list
-        // set up friend
-        Inventory firendInventory = new Inventory();
-        bookName = "Friend's Book";
-        genreID = 1;
-        condition = 2;
-        isListed = Boolean.TRUE;
-        friendBook = new Book(bookName, genreID, condition, isListed);
-        firendInventory.add(friendBook);
