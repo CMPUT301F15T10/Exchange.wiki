@@ -1,3 +1,7 @@
+###[Test Cases]
+(https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/BrowseTest.java)
+
+
 **Use Case**: "Owner Searches a Friend's Inventory"
 
 **Participating Actors**: Borrower
@@ -160,5 +164,3 @@
 
 6. the "browseable" property is already selected
 
-**Test case**
-[Link to JAVA](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/BrowseTest.java)
