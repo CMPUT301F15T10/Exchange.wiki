@@ -1,35 +1,47 @@
+###[TEST CASES](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ProfileTest.java)
+
+
 **US10.01.01**
 ***
-_Use Case Name_: `configPhotoDownload`
+**Use Case Name:** configPhotoDownload
 
-_Participating Actor:_ `User`
+**Participating Actor:** User
 
-_Goal:_ `As a user, I should be able to specify if I download images or not.`
+**Goal:** As a user, I should be able to specify if I download images or not.
 
-_Trigger:_ `Click on checkbox in configuration page`
+**Trigger:** Click on checkbox in configuration page
 
-_Preconditions:_` Previous configuration (of whether or not to download images) is known `
+**Preconditions:** Previous configuration (of whether or not to download images) is known 
 
-_Post-condition:_` New configuration is Stored and attributed to User's Configuration `
+**Post-condition:** New configuration is Stored and attributed to User's Configuration
 
-_Basic Flow of Events:_
+**Basic Flow of Events:**
 
-        1. Owner navigates to configuration page
+1. Owner navigates to configuration page
 
-        2. Settings appear
+2. Settings appear
 
-        3. User clicks on checkbox
+3. User clicks on checkbox
 
-        4. Setting is opposite of what it was before
+4. Setting is opposite of what it was before
 
-        5. User presses back to save settings
+5. User presses back to save settings
 
-_Exceptions:_` n/a`
 
-_Constraints:_ `n/a`
 
-_Test Cases:_
-[Click Here](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ConfigTest.java)
+**Exceptions:**
+
+n/a
+
+**Constraints:**
+
+n/a
+
+
+
+
+
+
 
 ***
 **US10.02.01**
@@ -64,5 +76,3 @@ _Exceptions:_
 
 _Constraints:_ `Profile exists`
 
-_Test Cases:_
-[Click Here](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ProfileTest.java)
