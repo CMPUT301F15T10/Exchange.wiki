@@ -2,7 +2,7 @@
 ###[TEST CASES](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/PhotographTest.java)
 
 
-**US06.01.01**
+**Case Number 6.1**
 ***
 **Use Case Name:** AttachPhotos
 
@@ -50,7 +50,7 @@
 
 
 ***
-**US06.02.01**
+**Case Number 6.2**
 ***
 **Use Case Name:** ViewPhoto
 
@@ -79,7 +79,7 @@
 **Constraints:** Photo exists
 
 ***
-**US06.03.01**
+**Case Number 6.3**
 ***
 **Use Case Name:** DeletePhoto
 
@@ -120,7 +120,7 @@
 
 
 ***
-**US06.04.01**
+**Case Number 6.4**
 ***
 **Use Case Name:** ImageSize
 
@@ -151,7 +151,7 @@
 1. Image must be under 65536 bytes
 
 ***
-**US06.05.01**
+**Case Number 6.5**
 ***
 **Use Case Name:** PhotoDownloads
 
