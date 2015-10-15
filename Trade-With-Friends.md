@@ -2,6 +2,7 @@
 
 *** 
 
+**Use Case Number**: 4.1
 
 **Use Case**: Offer a trade
 
@@ -87,6 +88,7 @@
 ************************************************************************************************************
 
 
+**Use Case Number**: 4.2
 **Use Case**: Receive notification
 
 **Participating Actors**: Owner
@@ -108,6 +110,8 @@
 
 ************************************************************************************************************
 
+
+**Use Case Number": 4.3
 
 **Use Case**: Accept/Decline Trade
 
@@ -145,6 +149,8 @@
 ************************************************************************************************************
 
 
+**Use Case Number**: 4.4
+
 **Use Case**: Counter Trade
 
 **Participating Actors**: Owner
@@ -172,6 +178,8 @@ Similar exception as in making a trade
 
 ************************************************************************************************************
 
+
+**Use Case Number**: 4.5
 
 **Use Case**: Edit Trade
 
@@ -209,6 +217,8 @@ Similar exception as in making a trade
 ************************************************************************************************************
 
 
+**Use Case Number**: 4.6
+
 **Use Case**: Delete Trade
 
 **Participating Actors**: Borrower
@@ -239,6 +249,8 @@ Similar exception as in making a trade
 ************************************************************************************************************
 
 
+**Use Case Number**: 4.7
+
 **Use Case**: Sending and email
 
 **Participating Actors**: Owner
@@ -266,6 +278,8 @@ Similar exception as in making a trade
 
 ************************************************************************************************************
 
+
+**Use Case Number**: 4.8
 
 **Use Case**: Browse History
 
@@ -300,6 +314,8 @@ Similar exception as in making a trade
 
 ************************************************************************************************************
 
+
+**Use Case Number**: 4.9
 
 **Use Case**: Browse History Advanced
 
