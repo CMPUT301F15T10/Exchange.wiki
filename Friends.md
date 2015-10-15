@@ -51,12 +51,20 @@
 **Basic Flow**:
 
 1. User click "view/search person" button main page
+
+
 2. System jumps to search activity and returns a Prompt, asking for Name, or ID.
+
 3. User Enters Information, and click confirm
+
 4. system display all members are founded
+
 5. user click person entry
+
 6. system ask if user want to add him/her as a friends
+
 7. user confirms
+
 8. person is added to friendslist
 
 **Exception**
@@ -90,10 +98,15 @@
 **Basic Flow**:
 
 1. user click a person entry in friendlist activity
+
 2. system pops up a option bar
+
 3. user click "delete" button
+
 4. System Returns a Prompt, asking to confirm
+
 5. User confirms
+
 6. System remove friends from friendlist and refresh screen
 
 **Exception**:
@@ -124,10 +137,14 @@
 
 **Basic Flow**:
 
-1. user click a person entry in friendlist activity
+1. user click My avatar
+
 2. system pops up option bar
-3. user clicks "viewprofile"
+
+3. user clicks "view my profile"
+
 4. System pops up a new activity
+
 5. System display my contact information and city in new activity
 
 **Exception**:
@@ -154,9 +171,13 @@
 **Basic Flow**: 
 
 1. user click a person entry in friendlist activity
+
 2. system pops up option bar
+
 3. user click "viewprofile"
+
 4. System pops up a new activity
+
 5. System display my contact information and city in new activity
 
 **Exception**:
