@@ -93,9 +93,9 @@
 
 **Goal**: User is able to see notifications
 
-**Trigger**: When one incoming trade that involves user as an owner
+**Trigger**: One incoming trade that involves user as an owner
 
-**Precondition**: One friend made a trade involving user as an owner
+**Precondition**: One friend makes a trade involving user as an owner
 
 **Postcondition**: The request is added to the trade request list
 
@@ -115,7 +115,7 @@
 
 **Goal**: Accept or decline a trade
 
-**Trigger**: When one trade involves user as an owner
+**Trigger**: One trade involves user as an owner
 
 **Precondition**: One friend made a trade involving me as an owner
 
