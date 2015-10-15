@@ -63,3 +63,6 @@ _Exceptions:_
        1. Invalid format for entry 
 
 _Constraints:_ `Profile exists`
+
+_Test Cases:_
+[Click Here](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ProfileTest.java)
