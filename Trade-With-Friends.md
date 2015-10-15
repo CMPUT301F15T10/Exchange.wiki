@@ -12,9 +12,9 @@
 
 **Trigger**: User  wants to trade with a friend
 
-**Precondition**: The person they want to trade has to be their friends.
+**Precondition**: The person they want to trade with has to be their friends.
 
-**Postcondition**: Trade is made, waiting friend to response.
+**Postcondition**: Trade is made, waiting friend to respond.
 
 **Basic Flow**: 
 
@@ -89,6 +89,7 @@
 
 
 **Use Case Number**: 4.2
+
 **Use Case**: Receive notification
 
 **Participating Actors**: Owner
@@ -103,15 +104,19 @@
 
 **Basic Flow**:
 
-1. System receives a trade that involves user as an owner and sends a notification to the user
+1. User goes to the Home page and then from there user goes to Trade Manager page
+
+2. System displays the number of trade request
 
 **Exceptions**:
+
+2 Before the user sees the notification, the other user deletes the trade offer
 
 
 ************************************************************************************************************
 
 
-**Use Case Number": 4.3
+**Use Case Number**: 4.3
 
 **Use Case**: Accept/Decline Trade
 
