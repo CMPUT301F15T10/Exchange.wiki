@@ -34,28 +34,31 @@ _Test Cases:_
 ***
 **US10.02.01**
 ***
-_Use Case Name_: editProfile
+_Use Case Name_: `editProfile`
 
-_Participating Actor:_ `Owner`
+_Participating Actor:_ `User, System`
 
-_Goal:_ `As a user, I should be to edit my profile.`
+_Goal:_ `As a user, I should be to edit my profile (Name, Phone, Location).`
 
-_Trigger:_ `Click on photo to enlarge it`
+_Trigger:_ `Edit profile button is pressed`
 
-_Preconditions:_ `Photo exists, item exists`
+_Preconditions:_ `Profile exists and information is known`
 
-_Post-condition: _`return to previous page`
+_Post-condition:_`Profile information is Stored and attributed to Owner's Profile`
 
-_Basic Flow of Events: _
+_Basic Flow of Events:_
 
-	`1. Owner clicks on thumbnail`
+	1. User navigates to profile page
 
-	`2. System enlarges photo `
+        2. User clicks on Name, Phone, or Location
+  
+        3. System Returns a Prompt, asking for new Name, Phone, or Location  
 
-	`3. Owner clicks "back"`
+        4. User Enters Information and presses OK
 
-	`4. System closes image, returns to previous page`
+        5. Data is Stored in the User's Profile
 
-_Exceptions:_` n/a`
+_Exceptions:_
+        `1. Invalid format for entry `
 
-_Constraints:_ `Photo exists`
+_Constraints:_ `Profile exists`
