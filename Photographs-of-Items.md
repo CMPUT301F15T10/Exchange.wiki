@@ -37,7 +37,9 @@
 **Exceptions:**
 
 2. Owner selects something that is not a photo or correct format
+
  2.1 System displays error
+
  2.2 System re-prompts Owner 
   
 
