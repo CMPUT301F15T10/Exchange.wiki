@@ -91,7 +91,7 @@
 
 **Participating Actors**: Owner
 
-**Goal**: As a Trade Manager, I want to send notification to user when there is an incoming trade
+**Goal**: User is able to see notifications
 
 **Trigger**: When one incoming trade that involves user as an owner
 
@@ -240,8 +240,6 @@ Similar exception as in making a trade
 
 
 **Use Case**: Sending and email
-
-**User Stories**: As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
 **Participating Actors**: Owner
 
