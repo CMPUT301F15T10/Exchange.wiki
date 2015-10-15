@@ -25,9 +25,13 @@
 5 return to login page
 
 **Exception**
+
 1 user don't click sign up
+
 1.1 system stays in login page and waiting
+
 3 user abort creating account
+
 3.1 system jumps back to login page
 
 *******************************************************************************
@@ -56,12 +60,19 @@
 8. person is added to friendslist
 
 **Exception**
+
 2 user don't enter any of the name or ID
+
 2.1 system keep the prompt
+
 2.2 user click back button to return the previous activity  
+
 5 user cannot find the target person in the list
+
 5.1 system keep the list displayed
+
 5.2 user click back button to return the previous activity  
+
 *******************************************************************************
 
 **USE CASE remove Friend**  US02.03.01
@@ -86,11 +97,17 @@
 6. System remove friends from friendlist and refresh screen
 
 **Exception**:
+
 3 user decides not to delete this person
+
 3.1 system keep everything steady
+
 3.2 user click back button to dismiss the option bar
+
 5 user click cancel instead of confirm
+
 5.1 deleting process abort
+
 *******************************************************************************
 
 **USE CASE view my profile**  US02.04.01
@@ -114,8 +131,11 @@
 5. System display my contact information and city in new activity
 
 **Exception**:
+
 5 user don't add contact information and city
+
 5.1 display nothing
+
 
 *******************************************************************************
 
@@ -141,4 +161,6 @@
 
 **Exception**:
 5 target person don't add contact information and city
+
 5.1 display nothing
+
