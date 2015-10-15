@@ -32,13 +32,13 @@ _Test Cases:_
 [Click Here](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ConfigTest.java)
 
 ***
-**US06.02.01**
+**US10.02.01**
 ***
-_Use Case Name_: ViewPhoto
+_Use Case Name_: editProfile
 
 _Participating Actor:_ `Owner`
 
-_Goal:_ `As an owner, I want to view any attached photograph for an item.`
+_Goal:_ `As a user, I should be to edit my profile.`
 
 _Trigger:_ `Click on photo to enlarge it`
 
