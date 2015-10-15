@@ -139,6 +139,8 @@
 
 **Exceptions**:
 
+6 One user accepts or declines the offer while the other user deletes or edits the offer
+
 
 ************************************************************************************************************
 
@@ -173,9 +175,7 @@ Similar exception as in making a trade
 
 **Use Case**: Edit Trade
 
-**User Stories**: As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
-
-**Participating Actors**: Borrower and Owner
+**Participating Actors**: Borrower, Owner
 
 **Goal**: Edit the trade
 
@@ -197,11 +197,13 @@ Similar exception as in making a trade
 
 5. Systems goes to the Items to Trade activity
 
-6. Similar procedure as making a trade
+6. User follow the similar procedure as making a trade
 
 7. System updates the trade details
 
 **Exceptions**:
+
+6 One user edits the trade details while the other user deletes the trade
 
 
 ************************************************************************************************************
@@ -230,6 +232,8 @@ Similar exception as in making a trade
 4. System deletes the trade, notify the other person about the deletion
 
 **Exceptions**:
+
+3 One user deletes the trade while the other user accepts/declines/edits the trade
 
 
 ************************************************************************************************************
@@ -267,7 +271,7 @@ Similar exception as in making a trade
 
 **Use Case**: Browse History
 
-**Participating Actors**: Borrower and Owner
+**Participating Actors**: Borrower, Owner
 
 **Goal**: View the trades history that involves me
 
@@ -301,40 +305,54 @@ Similar exception as in making a trade
 
 **Use Case**: Browse History Advanced
 
-**Participating Actors**: Borrower and Owner
+**Participating Actors**: Borrower, Owner
 
 **Goal**: View the trade history that separated into my trade offers and trades that offered to me 
-|-
-|Trigger
-|| User wants to view their past trade history. User pressed the My past trade button or My Current Trades button. User has an option
-|-
-|Precondition
-|| Trade was made before
-|-
-|Postcondition
-||
-|-
-|Basic Flow
-||1. User enters the Trade Manager activity from the home activity <br />
-2. System directs user to the Trade Manager activity <br />
-3. User can press the My Current Trade button if they want to view the current trade activity <br />
-4. System directs user to the MY Current Trade activity and displays the current trade list<br />
-5. User can select View My Offer to view their offers <br />
-6. System displays the current trade list where the user offers a trade <br />
-7. User can select View Trades Offered to Me <br />
-8. System displays the current trade list where trades are offered to the user <br />
-9. User can press the My Past Trade button (inside the Trade Manager activity) if they want to view the past trade activity <br />
-10. System directs user to the My Past Trade activity and displays the history <br />
-11. User can press the View My Offer button to view their offers <br />
-12. System displays the past trade list where the trades were offered by the user <br />
-13. User can press the View Trades Offered to Me to see the incoming trades in the past <br />
+
+**Trigger**: User wants to view their past trade history and presses My past trade button or My Current Trades button
+
+**Precondition**: Trade was made before
+
+**Postcondition**: System displays all past and current trades details
+
+**Basic Flow**:
+
+1. User enters the Trade Manager activity from the home activity 
+
+2. System directs user to the Trade Manager activity
+
+3. User can press the My Current Trade button if they want to view the current trade activity 
+
+4. System directs user to the MY Current Trade activity and displays the current trade list
+
+5. User can select View My Offer to view their offers 
+
+6. System displays the current trade list where the user offers a trade 
+
+7. User can select View Trades Offered to Me 
+
+8. System displays the current trade list where trades are offered to the user 
+
+9. User can press the My Past Trade button (inside the Trade Manager activity) if they want to view the past trade activity 
+
+10. System directs user to the My Past Trade activity and displays the history 
+
+11. User can press the View My Offer button to view their offers 
+
+12. System displays the past trade list where the trades were offered by the user
+
+13. User can press the View Trades Offered to Me to see the incoming trades in the past
+
 14. System displays the past trade list where the trades were offered to the user
-|-
-|Exceptions
-|| 1. No trade was made before <br />
-8. No trades that involves me as a borrower <br />
-10. No trades that involves me as an owner <br />
-12. No trades that involves me as a borrower <br />
-14. No trades that involves me as an owner
-|}
-* Note Basic Flow 5, 7, 11, 13: button names are subject to change
+
+**Exceptions**:
+
+1 No trade was made before 
+
+8 No trades that involves me as a borrower 
+
+10 No trades that involves me as an owner 
+
+12 No trades that involves me as a borrower 
+
+14 No trades that involves me as an owner
