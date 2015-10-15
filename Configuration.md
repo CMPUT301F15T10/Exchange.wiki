@@ -37,42 +37,39 @@ n/a
 
 n/a
 
-
-
-
-
-
-
 ***
 **US10.02.01**
 ***
-_Use Case Name_: `editProfile`
+**Use Case Name:** editProfile
 
-_Participating Actor:_ `User, System`
+**Participating Actor:** User, System
 
-_Goal:_ `As a user, I should be to edit my profile (Name, Phone, Location).`
+**Goal:** As a user, I should be to edit my profile (Name, Phone, Location).`
 
-_Trigger:_ `Edit profile button is pressed`
+**Trigger:** Edit profile button is pressed
 
-_Preconditions:_ `Profile exists and information is known`
+**Preconditions:** Profile exists and information is known
 
-_Post-condition:_`Profile information is Stored and attributed to Owner's Profile`
+**Post-condition:** Profile information is Stored and attributed to Owner's Profile
 
-_Basic Flow of Events:_
+**Basic Flow of Events:**
 
-        1. User navigates to profile page
+1. User navigates to profile page
 
-        2. User clicks on Name, Phone, or Location
+2. User clicks on Name, Phone, or Location
   
-        3. System Returns a Prompt, asking for new Name, Phone, or Location  
+3. System Returns a Prompt, asking for new Name, Phone, or Location  
 
-        4. User Enters Information and presses OK
+4. User Enters Information and presses OK
 
-        5. Data is Stored in the User's Profile
+5. Data is Stored in the User's Profile
 
-_Exceptions:_
 
-       1. Invalid format for entry 
 
-_Constraints:_ `Profile exists`
+**Exceptions:**
 
+1. Invalid format for entry 
+
+**Constraints:**
+
+1. Profile exists
