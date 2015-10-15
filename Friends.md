@@ -1,6 +1,6 @@
 [Link to test cases](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/Friendtest.java)
 
-**USE CASE username**
+**USE CASE username**  US02.01.01
 
 **Main actors**: Owner
 
@@ -8,7 +8,7 @@
 
 **Trigger**: create an account
 
-**Precondition**: having an account
+**Precondition**: network connection
 
 **Postcondition**: successfully attach a username to an account
 
@@ -22,14 +22,17 @@
 
 4 System creates a **PERSON** with a username
 
-5 return to login page, ask for password
+5 return to login page
 
 **Exception**
-* user abort creation of account
+1 user don't click sign up
+1.1 system stays in login page and waiting
+3 user abort creating account
+3.1 system jumps back to login page
 
 *******************************************************************************
 
-**USE CASE addFriend**
+**USE CASE add Friend**  US02.02.01
 
 **Main actors**: Owner
 
@@ -37,7 +40,7 @@
 
 **Trigger**: click on "add a friend" button
 
-**Precondition**: Owner know the information
+**Precondition**: Person is in the database 
 
 **Postcondition**: Target person is successfully added and displayed in friend list
 
@@ -53,11 +56,15 @@
 8. person is added to friendslist
 
 **Exception**
-user aborts adding while searching
-
+2 user don't enter any of the name or ID
+2.1 system keep the prompt
+2.2 user click back button to return the previous activity  
+5 user cannot find the target person in the list
+5.1 system keep the list displayed
+5.2 user click back button to return the previous activity  
 *******************************************************************************
 
-**USE CASE removeFriend**
+**USE CASE remove Friend**  US02.03.01
 
 **Main actors**: Owner
 
@@ -71,7 +78,7 @@ user aborts adding while searching
 
 **Basic Flow**:
 
-1. user click a person entry in viewperson activity
+1. user click a person entry in friendlist activity
 2. system pops up a option bar
 3. user click "delete" button
 4. System Returns a Prompt, asking to confirm
@@ -79,11 +86,14 @@ user aborts adding while searching
 6. System remove friends from friendlist and refresh screen
 
 **Exception**:
-User click "cancel" for promopt
-
+3 user decides not to delete this person
+3.1 system keep everything steady
+3.2 user click back button to dismiss the option bar
+5 user click cancel instead of confirm
+5.1 deleting process abort
 *******************************************************************************
 
-**USE CASE viewmyprofile**
+**USE CASE view my profile**  US02.04.01
 
 **Main actors**: Owner
 
@@ -97,15 +107,19 @@ User click "cancel" for promopt
 
 **Basic Flow**:
 
-1. user click a person entry in viewperson activity
+1. user click a person entry in friendlist activity
 2. system pops up option bar
-3. user click "viewprofile"
+3. user clicks "viewprofile"
 4. System pops up a new activity
 5. System display my contact information and city in new activity
 
+**Exception**:
+5 user don't add contact information and city
+5.1 display nothing
+
 *******************************************************************************
 
-**USE CASE viewprofile**
+**USE CASE view friends profile**  US02.05.01
 
 **Main actors**: Owner
 
@@ -119,8 +133,12 @@ User click "cancel" for promopt
 
 **Basic Flow**: 
 
-1. user click a person entry in viewperson activity
+1. user click a person entry in friendlist activity
 2. system pops up option bar
 3. user click "viewprofile"
 4. System pops up a new activity
 5. System display my contact information and city in new activity
+
+**Exception**:
+5 target person don't add contact information and city
+5.1 display nothing
