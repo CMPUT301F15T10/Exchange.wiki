@@ -24,15 +24,9 @@ _Basic Flow of Events:_
 
         5. User presses back to save settings
 
+_Exceptions:_` n/a`
 
-_Exceptions:_
-
- 	   N/A
-  
-
-_Constraints:_ 
-
-           N/A
+_Constraints:_ `n/a`
 
 _Test Cases:_
 https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ConfigTest.java
