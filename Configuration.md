@@ -6,7 +6,7 @@ _Participating Actor:_ `User`
 
 _Goal:_ `As a user, I should be able to specify if I download images or not.`
 
-_Trigger:_ `Click on checkbox in configuration page
+_Trigger:_ `Click on checkbox in configuration page`
 
 _Preconditions:_` Previous configuration (of whether or not to download images) is known `
 
