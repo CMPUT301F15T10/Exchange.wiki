@@ -29,7 +29,7 @@ _Exceptions:_` n/a`
 _Constraints:_ `n/a`
 
 _Test Cases:_
-`https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ConfigTest.java`
+`[Click Here](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ConfigTest.java)`
 
 ***
 **US06.02.01**
