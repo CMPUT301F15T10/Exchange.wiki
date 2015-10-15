@@ -14,15 +14,15 @@
 
 **Basic Flow**:
 
-  1 User click "sign up" in login page
+1. User click "sign up" in login page
 
-  2 System jump to sign up activity
+2. System jump to sign up activity
 
-  3 User Enters usernamen and other info and click "okay"
+3. User Enters usernamen and other info and click "okay"
 
-  4 System creates a **PERSON** with a username
+4. System creates a **PERSON** with a username
 
-  5 return to login page
+5. return to login page
 
 **Exception**
 
@@ -51,7 +51,6 @@
 **Basic Flow**:
 
 1. User click "view/search person" button main page
-
 
 2. System jumps to search activity and returns a Prompt, asking for Name, or ID.
 
@@ -181,6 +180,7 @@
 5. System display my contact information and city in new activity
 
 **Exception**:
+
 5 target person don't add contact information and city
 
 5.1 display nothing
