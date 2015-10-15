@@ -13,8 +13,8 @@ _Preconditions:_` Previous configuration (of whether or not to download images) 
 _Post-condition:_` New configuration is Stored and attributed to User's Configuration `
 
 _Basic Flow of Events:_
-`
-	1. Owner navigates to configuration page
+
+       `1. Owner navigates to configuration page
 
         2. Settings appear
 
@@ -22,8 +22,8 @@ _Basic Flow of Events:_
 
         4. Setting is opposite of what it was before
 
-        5. User presses back to save settings
-`
+        5. User presses back to save settings`
+
 _Exceptions:_` n/a`
 
 _Constraints:_ `n/a`
@@ -48,7 +48,7 @@ _Post-condition:_`Profile information is Stored and attributed to Owner's Profil
 
 _Basic Flow of Events:_
 
-	1. User navigates to profile page
+       `1. User navigates to profile page
 
         2. User clicks on Name, Phone, or Location
   
@@ -56,9 +56,10 @@ _Basic Flow of Events:_
 
         4. User Enters Information and presses OK
 
-        5. Data is Stored in the User's Profile
+        5. Data is Stored in the User's Profile`
 
 _Exceptions:_
+
        `1. Invalid format for entry `
 
 _Constraints:_ `Profile exists`
