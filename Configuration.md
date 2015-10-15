@@ -2,7 +2,7 @@
 [Profile TEST CASE](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ProfileTest.java)
 
 
-**US10.01.01**
+**Case Number 10.1**
 ***
 **Use Case Name:** configPhotoDownload
 
@@ -39,7 +39,7 @@ n/a
 n/a
 
 ***
-**US10.02.01**
+**Case Number 10.2**
 ***
 **Use Case Name:** editProfile
 
