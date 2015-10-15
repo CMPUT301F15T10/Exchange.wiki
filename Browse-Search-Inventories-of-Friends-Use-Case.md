@@ -1,6 +1,6 @@
-###[Test Cases]
-(https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/BrowseTest.java)
+###[Test Cases](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/BrowseTest.java)
 
+*** 
 
 **Use Case**: "Owner Searches a Friend's Inventory"
 
@@ -163,4 +163,3 @@
 1.there are no inventory of your own
 
 6. the "browseable" property is already selected
-
