@@ -2,9 +2,8 @@
 [Profile TEST CASE](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/ProfileTest.java)
 
 
-**Case Number 10.1**
-***
-**Use Case Name:** configPhotoDownload
+
+**Use Case Name:** Owner Configures Photo Download Options (10.01)
 
 **Participating Actor:** User
 
@@ -39,9 +38,8 @@ n/a
 n/a
 
 ***
-**Case Number 10.2**
-***
-**Use Case Name:** editProfile
+
+**Use Case Name:** User Edits Profile (10.02)
 
 **Participating Actor:** User, System
 
