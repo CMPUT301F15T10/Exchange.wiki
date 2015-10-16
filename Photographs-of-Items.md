@@ -2,9 +2,8 @@
 ###[TEST CASES](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/PhotographTest.java)
 
 
-**Case Number 6.1**
-***
-**Use Case Name:** AttachPhotos
+
+**Use Case Name:** Owner Attaches Photos (6.01)
 
 **Participating Actor:** Owner
 
@@ -50,9 +49,8 @@
 
 
 ***
-**Case Number 6.2**
-***
-**Use Case Name:** ViewPhoto
+
+**Use Case Name:** Owner Views Photo (6.02)
 
 **Participating Actor:** Owner
 
@@ -81,7 +79,7 @@
 ***
 **Case Number 6.3**
 ***
-**Use Case Name:** DeletePhoto
+**Use Case Name:** Owner Deletes Photo (6.03)
 
 **Participating Actor:** Owner
 
