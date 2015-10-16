@@ -3,7 +3,7 @@
 *** 
 
 
-**Use Case**: "Add Inventory Item offline" (10.1.1)
+**Use Case**: Add Inventory Item offline (10.1.1)
 
 **Participating Actors**: User
 
