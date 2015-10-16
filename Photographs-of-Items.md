@@ -149,8 +149,7 @@
 1. Image must be under 65536 bytes
 
 ***
-**Case Number 6.5**
-***
+
 **Use Case Name:** PhotoDownloads
 
 **Participating Actor:** Borrower
