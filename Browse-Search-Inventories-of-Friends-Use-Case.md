@@ -2,7 +2,7 @@
 
 ***
 
-**Use Case**: "Owner Searches a Friend's Inventory"
+**Use Case**: "Owner Searches a Friend's Inventory" (3.01)
 
 **Participating Actors**: Borrower
 
@@ -38,7 +38,7 @@
 
 ************************************************************************************************************
 
-**Use Case**: "SearchFriendInventoryByCategory"
+**Use Case**: "SearchFriendInventoryByCategory" (3.02)
 
 **Participating Actors**: Borrower
 
