@@ -2,7 +2,7 @@ Test Cases: https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/andro
 
 ***
 
-USE CASE **Owner Views Inventory**
+USE CASE **Owner Views Inventory** (1.01)
 
 Main actors: Owner
 
@@ -14,13 +14,17 @@ Postcondition: The User's Inventory is Returned
 
 Basic Flow:
 
-* Owner prompts System to View Inventory
-* System Returns a View containing the Owner's Inventory.
+1) Owner prompts System to View Inventory
+2) System Returns a View containing the Owner's Inventory.
+
+Exceptions:
+1 User is not Authenticated
+1.1 Display Error Dialog, redirect user to Login Activity
 
 -----------------------------------------------
 
 
-USE CASE **Owner Adds Item**
+USE CASE **Owner Adds Item** (1.02)
 
 Main actors: Owner
 
@@ -32,13 +36,20 @@ Postcondition: Inventory Item is Stored and attributed to Owner's Inventory
 
 Basic Flow:
 
-* User prompts System to Add or Edit an Item
-* System Returns a Prompt, asking for Name, Quantity, Quality, And Category
-* User Enters Information
-* Data is Stored in the User's Inventory
+1 User prompts System to Add or Edit an Item
+2 System Returns a Prompt, asking for Name, Quantity, Quality, And Category
+3 User Enters Information
+4 Data is Stored in the User's Inventory
+
+Exceptions:
+3 User Does not Complete Prompt
+3.1 Discard form data and throw popup dialog error
+4 Error in storing data
+4.1 Display error message
+4.2 Prompt user to try Again.
 
 -----------------------------------------
-USE CASE **Owner Removes Items**
+USE CASE **Owner Removes Items** (1.03)
 
 Main actors: Owner
 
@@ -62,8 +73,17 @@ Basic Flow:
 
    3.2) Data Prompt is removed and Data is NOT removed.
 
+Exceptions:
+1 Item does not Exist
+1.1 Display error popup
+1.2 Prompt user to try again
+3.1 Item removed error
+3.1.1 display error popup
+3.1.2 Prompt user to try again
+
+
 ----------------------------------------------------
-USE CASE **Owner Updates Item**
+USE CASE **Owner Updates Item** (1.04)
 
 Main actors: Owner, System
 
@@ -75,9 +95,20 @@ Postcondition: Inventory Item is Stored and attributed to Owner's Inventory
 
 Basic Flow:
 
-* User prompts System to Add or Edit and Item
-* System Returns a Prompt, asking for Name, Quantity, Quality, And Category
-* User Enters Information
-* Data is Stored in the User's Inventory
+1 User prompts System to Add or Edit and Item
+2 System Returns a Prompt, asking for Name, Quantity, Quality, And Category
+3 User Enters Information
+4 Data is Stored in the User's Inventory
+
+Exceptions:
+
+1 Item does not exist
+1.1 Display Error message
+1.2 Prompt User to try Again
+3 User does not complete manditory Information
+3.1 Prompt user to try again
+4 Item storage error
+4.1 Display Error message
+4.2 Prompt user to try again
 
 ----------------------------------------------------
