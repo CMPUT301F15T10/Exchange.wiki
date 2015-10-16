@@ -1,4 +1,4 @@
-USE CASE: Sharing
+USE CASE: Owner Shares Item with Friend (4.01)
 
 Main Actors: Owner, Friend
 
