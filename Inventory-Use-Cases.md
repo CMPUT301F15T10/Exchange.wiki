@@ -97,17 +97,17 @@ Test Cases: https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/andro
 
 
 ----------------------------------------------------
-USE CASE **Owner Updates Item** (1.04)
+**USE CASE** Owner Updates Item (1.04)
 
-Main actors: Owner, System
+**Main actors**: Owner, System
 
-Goal: Maintain an ITEM in an INVENTORY
+**Goal**: Maintain an ITEM in an INVENTORY
 
-Precondition: Inventory Item data is known
+**Precondition**: Inventory Item data is known
 
-Postcondition: Inventory Item is Stored and attributed to Owner's Inventory
+**Postcondition**: Inventory Item is Stored and attributed to Owner's Inventory
 
-Basic Flow:
+**Basic Flow**:
 
 1 User prompts System to Add or Edit and Item
 
@@ -117,7 +117,7 @@ Basic Flow:
 
 4 Data is Stored in the User's Inventory
 
-Exceptions:
+**Exceptions**:
 
 1 Item does not exist
 
