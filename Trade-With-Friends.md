@@ -2,7 +2,7 @@
 
 *** 
 
-**Use Case Number**: 4.1
+**Use Case Number**: 4.01
 
 **Use Case**: Offer a trade
 
@@ -88,7 +88,7 @@
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.2
+**Use Case Number**: 4.02
 
 **Use Case**: Receive notification
 
@@ -116,7 +116,7 @@
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.3
+**Use Case Number**: 4.03
 
 **Use Case**: Accept/Decline Trade
 
@@ -154,7 +154,7 @@
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.4
+**Use Case Number**: 4.04
 
 **Use Case**: Counter Trade
 
@@ -184,7 +184,7 @@ Similar exception as in making a trade
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.5
+**Use Case Number**: 4.05
 
 **Use Case**: Edit Trade
 
@@ -222,7 +222,7 @@ Similar exception as in making a trade
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.6
+**Use Case Number**: 4.06
 
 **Use Case**: Delete Trade
 
@@ -254,7 +254,7 @@ Similar exception as in making a trade
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.7
+**Use Case Number**: 4.07
 
 **Use Case**: Sending and email
 
@@ -284,7 +284,7 @@ Similar exception as in making a trade
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.8
+**Use Case Number**: 4.08
 
 **Use Case**: Browse History
 
@@ -320,7 +320,7 @@ Similar exception as in making a trade
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.9
+**Use Case Number**: 4.09
 
 **Use Case**: Browse History Advanced
 
