@@ -1,6 +1,6 @@
 [Link to test cases](https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/Friendtest.java)
 
-**USE CASE username**  US02.01.01
+**USE CASE username**  US02.01
 
 **Main actors**: Owner
 
@@ -36,7 +36,7 @@
 
 *******************************************************************************
 
-**USE CASE add Friend**  US02.02.01
+**USE CASE add Friend**  US02.02
 
 **Main actors**: Owner
 
@@ -82,7 +82,7 @@
 
 *******************************************************************************
 
-**USE CASE remove Friend**  US02.03.01
+**USE CASE remove Friend**  US02.03
 
 **Main actors**: Owner
 
@@ -122,7 +122,7 @@
 
 *******************************************************************************
 
-**USE CASE view my profile**  US02.04.01
+**USE CASE view my profile**  US02.04
 
 **Main actors**: Owner
 
@@ -155,7 +155,7 @@
 
 *******************************************************************************
 
-**USE CASE view friends profile**  US02.05.01
+**USE CASE view friends profile**  US02.05
 
 **Main actors**: Owner
 
