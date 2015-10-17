@@ -3,7 +3,7 @@
 *** 
 
 
-**Use Case**: Add Inventory Item offline (9.01.1)
+**Use Case**: Add Inventory Item offline (9.01)
 
 **Participating Actors**: User
 
@@ -39,7 +39,7 @@
 
 ************************************************************************************************************
 
-**Use Case**: Delete Inventory Item Offline (9.01.2)
+**Use Case**: Delete Inventory Item Offline (9.02)
 
 **Participating Actors**: User
 
@@ -65,7 +65,7 @@
 
 ************************************************************************************************************
 
-**Use Case**: View Friend's Inventory Offline (9.02.1)
+**Use Case**: View Friend's Inventory Offline (9.03)
 
 **Participating Actors**: User
 
@@ -97,7 +97,7 @@
 
 ************************************************************************************************************
 
-**Use Case**: Trade Offline (9.03.1)
+**Use Case**: Trade Offline (9.04)
 
 **Participating Actors**: User
 
