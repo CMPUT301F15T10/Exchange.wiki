@@ -1,4 +1,4 @@
-Test Cases: https://github.com/CMPUT301F15T10/Exchange/blob/master/app/src/androidTest/java/cmput301f15t10/exchange/InventoryTest.java
+[Test Cases](https://github.com/CMPUT301F15T10/Exchange/blob/Chuck/app/src/androidTest/java/cmput301f15t10/exchange/InventoryTest.java)
 
 ***
 
