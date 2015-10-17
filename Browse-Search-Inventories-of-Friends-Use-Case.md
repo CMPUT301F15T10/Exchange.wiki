@@ -80,8 +80,7 @@
 7. no inventory for one category
 
 ************************************************************************************************
-
-**Use Case**: "SearchFriendInventoryByText"
+**Use Case**: "SearchFriendInventoryByText" (3.03)
 
 **Participating Actors**: Borrower
 
@@ -128,7 +127,7 @@
 
 *********************************************************************************
 
-**Use Case**: "SetInventoryBrowseable"
+**Use Case**: "SetInventoryBrowseable" (3.04)
 
 **Participating Actors**: owner
 
