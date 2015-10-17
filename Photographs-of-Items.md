@@ -77,7 +77,7 @@
 **Constraints:** Photo exists
 
 ***
-**Case Number 6.3**
+**Case Number 6.03**
 ***
 **Use Case Name:** Owner Deletes Photo (6.03)
 
@@ -118,9 +118,9 @@
 
 
 ***
-**Case Number 6.4**
+**Case Number 6.04**
 ***
-**Use Case Name:** ImageSize
+**Use Case Name:** ImageSize (6.04)
 
 **Participating Actor:** Sysyadmin
 
@@ -150,7 +150,7 @@
 
 ***
 
-**Use Case Name:** PhotoDownloads
+**Use Case Name:** PhotoDownloads (6.05)
 
 **Participating Actor:** Borrower
 
