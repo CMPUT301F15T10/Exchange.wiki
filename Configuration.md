@@ -43,7 +43,7 @@ n/a
 
 **Participating Actor:** User, System
 
-**Goal:** As a user, I should be to edit my profile (Name, Phone, Location).`
+**Goal:** As a user, I should be to edit my profile (Name, Phone, Location).
 
 **Trigger:** Edit profile button is pressed
 
