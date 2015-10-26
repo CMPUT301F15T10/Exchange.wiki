@@ -10,24 +10,28 @@ Post Condition: Owner and Friend both have copies of Item
 
 Basic Flow:
 
-* Owner Selects a Friend
-* System returns Owner's Items
-* Owner Selects Item
-* Item is copied to Friend's inventory
+1 Owner Selects a Friend
+
+2 System returns Owner's Items
+
+3 Owner Selects Item
+
+4 Item is copied to Friend's inventory
 
 Exception:
 
-* Owner has no Friends
-* System returns Error, Prompts to Add Friends
+1 Owner has no Friends
 
-Exception:
+1.1 System returns Error
 
-* Owner has no Items
-* System prompts User to Add Item
+1.2 Prompts to Add Friends
 
-Exception:
+2 Owner has no Items
 
-* Item is not Sharable
-* System prompts user to choose sharable Item
+2.1 System prompts User to Add Item
+
+3 Item is not Sharable
+
+3.1 System prompts user to choose sharable Item
 
 Include: Friend, Owner, ownerInventory, inventoryItem, Inventory
