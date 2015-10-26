@@ -32,9 +32,21 @@
 
 3. user have no fiends
 
+3.1 Return Error Prompt.
+
+3.2 Ask User to Add Friends
+
 5. user's friends has no inventory
 
+3.1 Return Error Prompt
+
+3.2 Prompt user to pick another friend
+
 5. all the inventory of friends are not visible
+
+5.1 Return Error Prompt
+
+5.2 Ask User to Pick a different friend
 
 ************************************************************************************************************
 
@@ -73,11 +85,25 @@
 
 5. there are no inventory for this friend
 
+5.1 Show Error Prompt
+
+5.2 Prompt user to pick another friend
+
 7. no category you could choose
+
+5.1 Display results as "Default"
 
 7. no matched category
 
+7.2 Show Error
+
+7.3 Prompt user to select a different category 
+
 7. no inventory for one category
+
+7.4 Show Error
+
+7.5 Prompt user to pick a different catagory
 
 ************************************************************************************************
 **Use Case**: "SearchFriendInventoryByText" (3.03)
