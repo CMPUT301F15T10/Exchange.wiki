@@ -108,7 +108,9 @@
 **Exceptions:**
 
 2. Owner decides they don’t want to remove image
+
  2.1 Owner clicks 'cancel,' 
+
  2.2 System takes Owner to previous screen
 
 **Constraints:**
@@ -141,7 +143,9 @@
 **Exceptions: **
 
 2. Image is greater than specified size
+
  2.1 System shows error message 
+
  2.2 System prompts user for new image
 
 **Constraints:**
