@@ -12,6 +12,7 @@
 
 ## UML Diagram
 * [UML Diagram](https://github.com/CMPUT301F15T10/Exchange/wiki/UML-Diagram)
+
 ### Storyboards
 * [Adding an Item](https://github.com/CMPUT301F15T10/Exchange/wiki/Adding-an-Item-Storyboard)  
 * [Adding a Friend](https://github.com/CMPUT301F15T10/Exchange/wiki/Adding-a-Friend-Storyboard)  
