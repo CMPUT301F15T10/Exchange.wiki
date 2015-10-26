@@ -99,9 +99,9 @@
 
 3.2 Prompt user to add friends
 
-5) Unable to access friend's inventory
+5 Unable to access friend's inventory
 
-5a Clicking on that option instead pops up a dialog box telling the user that the friend's inventory items have not been cached and thus is not viewable offline.
+5.1 Clicking on that option instead pops up a dialog box telling the user that the friend's inventory items have not been cached and thus is not viewable offline.
 
 ************************************************************************************************************
 
@@ -125,4 +125,4 @@
 
 1) Unable to access friend's inventory
 
-1a Similar Exception happens as in the case of viewing Friend's inventory offline.
+1.1 Similar Exception happens as in the case of viewing Friend's inventory offline.
