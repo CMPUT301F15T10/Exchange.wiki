@@ -31,7 +31,9 @@
 
 **Exceptions:**
 
-n/a
+4 Setting is unable to be set
+
+4.1 Display Error Message
 
 **Constraints:**
 
@@ -68,6 +70,8 @@ n/a
 **Exceptions:**
 
 1. Invalid format for entry 
+
+1.1 Prompt user to Correct input
 
 **Constraints:**
 
