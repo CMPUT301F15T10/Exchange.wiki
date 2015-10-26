@@ -37,6 +37,8 @@
 
 6 Phone memory Full Issues
 
+6.1 Display Error message.
+
 ************************************************************************************************************
 
 **Use Case**: Delete Inventory Item Offline (9.02)
@@ -90,6 +92,12 @@
 5 User clicks on to that option of viewing friend's inventory and is taken to his/her friend's inventory page.
 
 **Exceptions**:
+
+3 User has no Friends
+
+3.1 Display Error Message
+
+3.2 Prompt user to add friends
 
 5) Unable to access friend's inventory
 
