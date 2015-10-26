@@ -88,6 +88,8 @@
 
 16 Nothing in the friend's inventory
 
+16.1 Prompt user to choose a different friend
+
 
 ************************************************************************************************************
 
@@ -119,6 +121,8 @@
 1.1 Send notification when user connects to the internet
 
 2 Before the user sees the notification, the other user deletes the trade offer
+
+2.1 Notification is deleted and user is notified that the trade was cancelled.
 
 
 ************************************************************************************************************
@@ -162,6 +166,10 @@
 
 6 One user accepts or declines the offer while the other user deletes or edits the offer
 
+6.1 Notify the accepting user that the trade was not approved. 
+
+6.2 Prompt accepting user to make a counter-offer.
+
 
 ************************************************************************************************************
 
@@ -190,7 +198,9 @@
 
 **Exceptions**:
 
-Similar exception as in making a trade
+3 Trade Exception
+
+3.1 Follow exceptions of Accept/Reject trade
 
 1 Connection lost
 
@@ -238,6 +248,8 @@ Similar exception as in making a trade
 
 6 One user edits the trade details while the other user deletes the trade
 
+6.1 Notify editing user that the trade was cancelled
+
 
 ************************************************************************************************************
 
@@ -274,6 +286,8 @@ Similar exception as in making a trade
 
 3 One user deletes the trade while the other user accepts/declines/edits the trade
 
+3.1 Notify both trade users that the trade has been cancelled
+
 
 ************************************************************************************************************
 
@@ -307,6 +321,8 @@ Similar exception as in making a trade
 1.1 Continue when connects to internet
 
 2 User has not set up their email account yet
+
+2.1 Prompt user to add Email details
 
 
 ************************************************************************************************************
@@ -344,7 +360,11 @@ Similar exception as in making a trade
 
 1 No trade was made before
 
+1.1 Display a message that says "No Trades Yet"
+
 1 No trade involved user as either a borrower or an owner
+
+1.1 Display a message that says "No Trades Yet"
 
 
 ************************************************************************************************************
@@ -398,10 +418,20 @@ Similar exception as in making a trade
 
 1 No trade was made before 
 
+1.1 Display a message that says "No Trades Yet"
+
 8 No trades that involves me as a borrower 
+
+8.1 Display a message that says "No Trades Yet"
 
 10 No trades that involves me as an owner 
 
+10.1 Display a message that says "No Trades Yet"
+
 12 No trades that involves me as a borrower 
 
+12.1 Display a message that says "No Trades Yet"
+
 14 No trades that involves me as an owner
+
+14.1 Display a message that says "No Trades Yet"
