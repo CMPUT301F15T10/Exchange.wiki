@@ -82,6 +82,10 @@
 
 4.1 Follow the steps of adding a friend (https://github.com/CMPUT301F15T10/Exchange/wiki/Friends)
 
+6 Connection lost
+
+6.1 Perform Offline Behaviour
+
 16 Nothing in the friend's inventory
 
 
@@ -109,6 +113,10 @@
 2. System displays the number of trade request
 
 **Exceptions**:
+
+1 Connection lost
+
+1.1 Send notification when user connects to the internet
 
 2 Before the user sees the notification, the other user deletes the trade offer
 
@@ -148,6 +156,10 @@
 
 **Exceptions**:
 
+4 Connection lost
+
+4.1 Perform same procedure as in Offline Behaviour
+
 6 One user accepts or declines the offer while the other user deletes or edits the offer
 
 
@@ -179,6 +191,10 @@
 **Exceptions**:
 
 Similar exception as in making a trade
+
+1 Connection lost
+
+1.1 Continue when connects to internet
 
 
 ************************************************************************************************************
@@ -216,6 +232,10 @@ Similar exception as in making a trade
 
 **Exceptions**:
 
+1 Connection lost
+
+1.1 Perform same procedure as is Offline Behaviour
+
 6 One user edits the trade details while the other user deletes the trade
 
 
@@ -248,6 +268,10 @@ Similar exception as in making a trade
 
 **Exceptions**:
 
+1 Connection Lost
+
+1.1 Perform same procedure as in Offline Behaviour
+
 3 One user deletes the trade while the other user accepts/declines/edits the trade
 
 
@@ -277,6 +301,10 @@ Similar exception as in making a trade
 3. User can type their comments about the current trade they have and send an email
 
 **Exceptions**:
+
+1 Connection lost
+
+1.1 Continue when connects to internet
 
 2 User has not set up their email account yet
 
@@ -315,6 +343,8 @@ Similar exception as in making a trade
 **Exceptions**:
 
 1 No trade was made before
+
+1 No trade involved user as either a borrower or an owner
 
 
 ************************************************************************************************************
