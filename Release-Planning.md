@@ -15,7 +15,7 @@
 
 3. Project Part 4 
 
-(Nov 6th, 2015): 100% Completion of the Friend and Inventory subprojects within the Model. Trading user stories will be addressed and prototyped, ready to be refined. Connection to UI with working CRUD will have begun. Running prototype of MVC(Minimum Valued Product). Work on Online Integration will take priority as will serialization and Photos, as the resources become available when  Friends and Inventory subteams complete their subprojects. Settings User Stories will be addressed.
+(Nov 6th, 2015): 50% Completion of the Friend and Inventory subprojects within the Model. Trading user stories will be addressed and prototyped, ready to be refined. Connection to UI with working CRUD will have begun. Running prototype of MVC(Minimum Valued Product). Work on Online Integration will take priority as will serialization and Photos, as the resources become available when  Friends and Inventory subteams complete their subprojects. Settings User Stories will be addressed.
 
 (Nov 7 - Nov 29, 2015): Continue work on the Model and the UI. Apply TA feedback, and continue to update the Wiki as required to maintain documentation. Code Quality Audit will be completed, and issues will be placed in the Bugtracker.
 
