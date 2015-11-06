@@ -13,7 +13,7 @@ We are a team of 7 members:
 Everything you need can be accessed from the table on the right-hand side.
 
 **Milestone Goals:**
-Our release planning can be found by [clicking here](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning).
+Our release planning can be found by [clicking here](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning).  
 **Progress:**
 Our progress can be found by [clicking here](https://github.com/CMPUT301F15T10/Exchange/wiki/Progress).
 
