@@ -7,10 +7,10 @@
 (Oct 26th, 2015): OOP design and UML completion. All test cases and UML will be completed. Work will continue on the model. With Inventory and Friends classes having begun work. One subteam will work on Friends, and the other subteam will work in Inventory. Completion of the Wiki as required by the Feedback given by our TA. 
 
 (Oct 26 - Nov 6th, 2015): 
-    Work on the main structure and model of the program will continue. 
-    Begin integration of Online Services (ElasticSearch)
-    Groundwork for serialization will begin.
-    (After TA Feedback): Application of feedback fixes from Part 3. Continued work on project with TA feedback 
+Work on the main structure and model of the program will continue. 
+Begin integration of Online Services (ElasticSearch)
+Groundwork for serialization will begin.
+(After TA Feedback): Application of feedback fixes from Part 3. Continued work on project with TA feedback 
     
 
 3. Project Part 4 
