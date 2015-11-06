@@ -7,6 +7,10 @@
 * User can sort inventory list by category
 * User can view their own profile
 * User can edit their own profile
+* Inventory View is implemented
+* Edit Item View is implemented
+* Edit Profile View is implemented
+* View Profile View is implemented
 * UI components have been completed and will be updated as seen fit
 * Tests for most classes pass
 * Merged all branches into Nov2Master for unified code
