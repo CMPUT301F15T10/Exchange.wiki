@@ -5,3 +5,4 @@
 * UI components have been completed and will be updated as seen fit
 * Tests for most classes pass
 * Merged all branches into Nov2Master for unified code
+* Compiled a Javadoc which can be found [here](http://cmput301f15t10.github.io/)
