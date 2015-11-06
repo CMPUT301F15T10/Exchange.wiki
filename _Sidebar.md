@@ -5,6 +5,7 @@
 * [Glossary](https://github.com/CMPUT301F15T10/Exchange/wiki/Glossary)  
 * [Competitive Products](https://github.com/CMPUT301F15T10/Exchange/wiki/Competitive-Products)  
 * [Task Management](https://github.com/CMPUT301F15T10/Exchange/wiki/Task-Management)
+* [Reuse](https://github.com/CMPUT301F15T10/Exchange/wiki/Reuse)
 * [LICENSE](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
 
 ## UML Diagram
