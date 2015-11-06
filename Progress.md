@@ -1,0 +1,5 @@
+# Tasks Completed by Nov 6, 2015
+* UML feedback addressed. Updated UML can be found [here](https://raw.githubusercontent.com/CMPUT301F15T10/Exchange/Nov2Master/docs/UML%20Diagram/ExchangeUML.png)
+* DataIO Model/Controller for User has been implemented
+* User can login and make changes to their profile/inventory locally
+* UI components have been completed and will be updated as seen fit
