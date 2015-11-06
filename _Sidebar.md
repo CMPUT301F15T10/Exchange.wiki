@@ -1,5 +1,6 @@
 # Main
 * [Home](https://github.com/CMPUT301F15T10/Exchange/wiki)  
+* [Progress](https://github.com/CMPUT301F15T10/Exchange/wiki/Progress)
 * [Release Planning](https://github.com/CMPUT301F15T10/Exchange/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F15T10/Exchange/wiki/Glossary)  
 * [Competitive Products](https://github.com/CMPUT301F15T10/Exchange/wiki/Competitive-Products)  
