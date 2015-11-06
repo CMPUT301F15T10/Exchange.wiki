@@ -2,6 +2,7 @@
 * UML feedback addressed. Updated UML can be found [here](https://raw.githubusercontent.com/CMPUT301F15T10/Exchange/Nov2Master/docs/UML%20Diagram/ExchangeUML.png)
 * DataIO Model/Controller for User has been implemented
 * DataIO is groundwork for implementation into ElasticSearch
+* Multiple users locally
 * User can login
 * User can add item
 * User can sort inventory list by category
