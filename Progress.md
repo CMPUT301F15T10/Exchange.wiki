@@ -3,3 +3,5 @@
 * DataIO Model/Controller for User has been implemented
 * User can login and make changes to their profile/inventory locally
 * UI components have been completed and will be updated as seen fit
+* Tests for most classes pass
+* Merged all branches into Nov2Master for unified code
