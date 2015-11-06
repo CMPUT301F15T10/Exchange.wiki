@@ -2,7 +2,11 @@
 * UML feedback addressed. Updated UML can be found [here](https://raw.githubusercontent.com/CMPUT301F15T10/Exchange/Nov2Master/docs/UML%20Diagram/ExchangeUML.png)
 * DataIO Model/Controller for User has been implemented
 * DataIO is groundwork for implementation into ElasticSearch
-* User can login and make changes to their profile/inventory locally
+* User can login
+* User can add item
+* User can sort inventory list by category
+* User can view their own profile
+* User can edit their own profile
 * UI components have been completed and will be updated as seen fit
 * Tests for most classes pass
 * Merged all branches into Nov2Master for unified code
