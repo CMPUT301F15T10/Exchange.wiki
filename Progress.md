@@ -6,3 +6,4 @@
 * Tests for most classes pass
 * Merged all branches into Nov2Master for unified code
 * Compiled a Javadoc which can be found [here](http://cmput301f15t10.github.io/)
+* Reuse Statement can be found [here](https://github.com/CMPUT301F15T10/Exchange/wiki/Reuse)
