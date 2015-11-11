@@ -7,6 +7,7 @@
 * [Task Management](https://github.com/CMPUT301F15T10/Exchange/wiki/Task-Management)
 * [Reuse](https://github.com/CMPUT301F15T10/Exchange/wiki/Reuse)
 * [LICENSE](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
+* [DEMO Videos](https://github.com/CMPUT301F15T10/Exchange/wiki/Demo-Videos)
 
 ## UML Diagram
 * [UML Diagram](https://github.com/CMPUT301F15T10/Exchange/wiki/UML-Diagram)
