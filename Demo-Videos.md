@@ -1,0 +1,3 @@
+## For Project Part 4:
+
+There are 3 demo video files [Here](https://github.com/CMPUT301F15T10/Exchange/tree/Nov2Master/DEMO/Part_4). Inventory video file illustrates the inventory use cases. Friends_and_BrowseFriendInventory file illustrates the Friends and BrowseFriendInventory use cases. Rest file illustrates the view and edit profile use cases, configuration use cases and the rest of the incomplete Trade use cases. The trade UI as you can see is prepared and we are waiting for the trade model backend to be completed before we can finish the Trade stories. What remains to be done is server connectivity that allows the App to update any new app user with its local storage memory. The photograph of items use cases are also needed to be done.
