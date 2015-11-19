@@ -210,7 +210,7 @@
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.05
+**Use Case Number**: 4.05, 4.11
 
 **Use Case**: Edit Trade
 
@@ -238,7 +238,7 @@
 
 6. User follow the similar procedure as making a trade
 
-7. System updates the trade details
+7. System updates the trade details, trade is now considered current and in-progress 
 
 **Exceptions**:
 
