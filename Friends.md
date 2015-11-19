@@ -211,7 +211,7 @@
 
 **Exception**
 
-1 Multiple users have the same amount of trades
+1 Multiple users have the same amount of trades  
 1.1 Randomly order users who have the same amount of trades
 
 *******************************************************************************
