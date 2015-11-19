@@ -185,3 +185,33 @@
 
 5.1 display nothing
 
+*******************************************************************************
+
+**USE CASE top traders**  US12.01
+
+**Main actors**: Owner
+
+**Goal**: View top traders of the app
+
+**Trigger**: Click on "top traders" option from view
+
+**Precondition**: User is in view/search person page
+
+**Postcondition**: Top traders are displayed in listview
+
+**Basic Flow**:
+
+1. User click "view/search person" button main page
+
+2. System jumps to search activity
+
+3. User selects "top traders" under view
+
+4. System displays top traders sorted based on number of successful (current, in-progress, and complete) trades
+
+**Exception**
+
+1 Multiple users have the same amount of trades
+1.1 Randomly order users who have the same amount of trades
+
+*******************************************************************************
