@@ -33,6 +33,7 @@
 * [Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Friends)
 * [Configuration](https://github.com/CMPUT301F15T10/Exchange/wiki/Configuration)
 * [Trade With Friends](https://github.com/CMPUT301F15T10/Exchange/wiki/Trade-With-Friends)
+* [Geolocation](https://github.com/CMPUT301F15T10/Exchange/wiki/Geolocation)
 
 ## User Stories
 [List of User Stories](https://github.com/CMPUT301F15T10/Exchange/wiki/List-of-User-Stories)
