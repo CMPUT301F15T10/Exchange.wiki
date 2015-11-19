@@ -14,10 +14,20 @@
 
 **Basic Flow**:
 
+1 User prompts System to Add or Edit an Item
+
+2 System Returns a page where item details can be edited
+
+3 The location field is set to a default geolocation
+
+4 User can also select "geolocation icon" to set location using GPS
+
+4 Data is Stored in the User's Inventory
 
 
 **Exceptions**:
 
+N/A
 
 ************************************************************************************************************
 
