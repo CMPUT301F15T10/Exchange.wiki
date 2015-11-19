@@ -328,7 +328,7 @@
 ************************************************************************************************************
 
 
-**Use Case Number**: 4.08
+**Use Case Number**: 4.08, 4.12
 
 **Use Case**: Browse History
 
@@ -336,7 +336,7 @@
 
 **Goal**: View the trades history that involves me
 
-**Trigger**: User wants to view their past trade history. User pressed the My past trade button or My Current Trades button
+**Trigger**: User wants to view their past or current in-progress trade history. User pressed the My past trade button or My Current Trades button
 
 **Precondition**: At least one trade involves the user either as an owner or a borrower
 
