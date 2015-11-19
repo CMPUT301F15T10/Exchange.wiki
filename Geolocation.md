@@ -38,29 +38,32 @@ N/A
 
 **Participating Actors**: Owner
 
-**Goal**: User is able to see notifications
+**Goal**: User is able to sort items based on current location
 
-**Trigger**: One incoming trade that involves user as an owner
+**Trigger**: User chooses the sort by option "current location"
 
-**Precondition**: One friend makes a trade involving user as an owner
+**Precondition**: User is in inventory activity
 
-**Postcondition**: The request is added to the trade request list
+**Postcondition**: Inventory is shown by "current location"
 
 **Basic Flow**:
 
-1. User goes to the Home page and then from there user goes to Trade Manager page
 
-2. System displays the number of trade request
+1.User clicks on the inventory button from the main page
+
+
+2.User clicks the "search by" option button
+
+
+3.User chooses the "current location" option
+
+
 
 **Exceptions**:
 
-1 Connection lost
+1 Current location unavailable
 
-1.1 Send notification when user connects to the internet
-
-2 Before the user sees the notification, the other user deletes the trade offer
-
-2.1 Notification is deleted and user is notified that the trade was cancelled.
+1.1 Use a default location
 
 
 ************************************************************************************************************
