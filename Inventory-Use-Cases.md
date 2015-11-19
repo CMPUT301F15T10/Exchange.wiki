@@ -150,7 +150,7 @@
 
 **Basic Flow**:
 
-1 User prompts System to Clone an item
+1 User prompts System to Clone an item after navigating to desired item
 
 2 System Returns a Prompt with Name, Quantity, Quality, And Category prefilled in
 
