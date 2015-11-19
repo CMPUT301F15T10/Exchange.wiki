@@ -445,13 +445,13 @@
 
 **Participating Actors**: Borrower, Owner
 
-**Goal**: View the trades history that involves me
+**Goal**: Owner completes borrowing
 
-**Trigger**: User wants to view their past trade history. User pressed the My past trade button or My Current Trades button
+**Trigger**: Owner presses "complete" button on trade page of item
 
-**Precondition**: At least one trade involves the user either as an owner or a borrower
+**Precondition**: Owner receives item from Borrower
 
-**Postcondition**: System displays all past and current trades details
+**Postcondition**: System completes trade
 
 **Basic Flow**: 
 
@@ -463,19 +463,13 @@
 
 4. System directs user to the MY Current Trade activity and displays the current trade list
 
-5. User can press the My Past Trade button (inside the Trade Manager activity) if they want to view the past trade activity
+5. User selects item from current trade list
 
-6. System directs user to the My Past Trade activity and displays the history
+6. User selects "complete" button from item page
 
 **Exceptions**:
 
-1 No trade was made before
-
-1.1 Display a message that says "No Trades Yet"
-
-1 No trade involved user as either a borrower or an owner
-
-1.1 Display a message that says "No Trades Yet"
+N/A
 
 
 ************************************************************************************************************
