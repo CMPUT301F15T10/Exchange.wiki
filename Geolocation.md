@@ -1,6 +1,6 @@
-**Use Case Number**: 11.01
+**Use Case Number**: 11.01, 11.03, 11.04
 
-**Use Case**: 
+**Use Case**: Edit location of item using geolocation
 
 **Participating Actors**: 
 
@@ -17,6 +17,40 @@
 
 
 **Exceptions**:
+
+
+************************************************************************************************************
+
+
+**Use Case Number**: 11.02
+
+**Use Case**: Search for items based on current location
+
+**Participating Actors**: Owner
+
+**Goal**: User is able to see notifications
+
+**Trigger**: One incoming trade that involves user as an owner
+
+**Precondition**: One friend makes a trade involving user as an owner
+
+**Postcondition**: The request is added to the trade request list
+
+**Basic Flow**:
+
+1. User goes to the Home page and then from there user goes to Trade Manager page
+
+2. System displays the number of trade request
+
+**Exceptions**:
+
+1 Connection lost
+
+1.1 Send notification when user connects to the internet
+
+2 Before the user sees the notification, the other user deletes the trade offer
+
+2.1 Notification is deleted and user is notified that the trade was cancelled.
 
 
 ************************************************************************************************************
