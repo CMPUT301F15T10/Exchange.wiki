@@ -136,3 +136,37 @@
 4.2 Prompt user to try again
 
 ----------------------------------------------------
+
+
+**USE CASE** User Clones An Item (13.01)
+
+**Main actors**: Owner
+
+**Goal**: Maintain and store an ITEM to an INVENTORY after cloning an item
+
+**Precondition**: Inventory Item data is known
+
+**Postcondition**: Inventory Item is Stored and attributed to Owner's Inventory
+
+**Basic Flow**:
+
+1 User prompts System to Clone an item
+
+2 System Returns a Prompt with Name, Quantity, Quality, And Category prefilled in
+
+3 User modified Information if needed
+
+4 Data is Stored in the User's Inventory
+
+**Exceptions**:
+3 User Does not Complete Prompt
+
+3.1 Discard form data and throw popup dialog error
+
+4 Error in storing data
+
+4.1 Display error message
+
+4.2 Prompt user to try Again.
+
+-----------------------------------------
