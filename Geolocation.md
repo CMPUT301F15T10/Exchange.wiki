@@ -2,15 +2,15 @@
 
 **Use Case**: Edit location of item using geolocation
 
-**Participating Actors**: 
+**Participating Actors**: Owner
 
-**Goal**: 
+**Goal**: Location of item is assigned using geolocation
 
-**Trigger**: 
+**Trigger**: User adds/edits an item
 
-**Precondition**: 
+**Precondition**: Owner adds an item to their inventory
 
-**Postcondition**: 
+**Postcondition**: Location is added to the item
 
 **Basic Flow**:
 
