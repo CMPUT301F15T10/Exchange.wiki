@@ -435,3 +435,47 @@
 14 No trades that involves me as an owner
 
 14.1 Display a message that says "No Trades Yet"
+
+************************************************************************************************************
+
+
+**Use Case Number**: 4.10
+
+**Use Case**: Complete Borrowing
+
+**Participating Actors**: Borrower, Owner
+
+**Goal**: View the trades history that involves me
+
+**Trigger**: User wants to view their past trade history. User pressed the My past trade button or My Current Trades button
+
+**Precondition**: At least one trade involves the user either as an owner or a borrower
+
+**Postcondition**: System displays all past and current trades details
+
+**Basic Flow**: 
+
+1. User enters the Trade Manager activity from the home activity
+
+2. System directs user to the Trade Manager activity
+
+3. User can press the My Current Trade button if they want to view the current trade activity
+
+4. System directs user to the MY Current Trade activity and displays the current trade list
+
+5. User can press the My Past Trade button (inside the Trade Manager activity) if they want to view the past trade activity
+
+6. System directs user to the My Past Trade activity and displays the history
+
+**Exceptions**:
+
+1 No trade was made before
+
+1.1 Display a message that says "No Trades Yet"
+
+1 No trade involved user as either a borrower or an owner
+
+1.1 Display a message that says "No Trades Yet"
+
+
+************************************************************************************************************
