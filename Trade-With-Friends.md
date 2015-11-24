@@ -473,3 +473,41 @@ N/A
 
 
 ************************************************************************************************************
+
+
+**Use Case Number**: 4.11
+
+**Use Case**: Current and in-progress trade
+
+**Participating Actors**: Borrower, Owner
+
+**Goal**: Item is borrowed
+
+**Trigger**: Owner accepts the trade and the item is borrowed
+
+**Precondition**: Owner accepts the trade and trade is in progress
+
+**Postcondition**: Trade is considered current and in progress
+
+**Exception**: N/A
+
+
+************************************************************************************************************
+
+**Use Case Number**: 4.12
+
+**Use Case**: Browse in-progress trades and complete trades
+
+**Participating Actors**: Borrower, Owner
+
+**Goal**: Shows a lists of in-progress trade and complete trades
+
+**Trigger**: User wants to view their past trade history and presses My past trade button or My Current Trades button
+
+**Precondition**: Trade was made before
+
+**Postcondition**: System displays all past and current trades details
+
+**Exception**: N/A
+
+************************************************************************************************************
