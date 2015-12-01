@@ -19,6 +19,8 @@ Our progress can be found by [clicking here](https://github.com/CMPUT301F15T10/E
 **Demo Videos:**
 Go [here](https://github.com/CMPUT301F15T10/Exchange/wiki/Demo-Videos)
 
+DEMO: laingsoft.org/cmput301/demo1.webm
+
 -----------------------------
 
 Project is licensed under: [GPL V3](https://github.com/CMPUT301F15T10/Exchange/wiki/LICENSE)
